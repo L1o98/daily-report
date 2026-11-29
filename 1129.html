@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>产业投研日报 VOL.141 · 2026.11.29</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --ink:#2c1810;--ink-light:#5a3e35;--ghost:#9e8878;
+  --paper:#f7f4ef;--paper-warm:#f0ebe0;--paper-deep:#e8dfd0;--border:#d8cfc0;
+  --mast:#3b1a06;--accent:#b45309;--accent-light:#f7eddb;--accent-deep:#92400e;
+  --pill-hot:#dc2626;--pill-new:#1d4ed8;--pill-spread:#7c3aed;--pill-data:#0f766e;--pill-green:#15803d;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:'Noto Sans SC',sans-serif;font-size:13px;line-height:1.65;max-width:860px;margin:0 auto;}
+em{font-style:normal;background:rgba(147,197,253,0.30);padding:0 4px;border-radius:3px;color:#1e40af;font-weight:500;}
+
+.alert-bar{background:#1e3a5f;padding:13px 32px;display:flex;align-items:flex-start;gap:12px;border-bottom:2px solid #3b82f6;}
+.alert-icon{font-size:18px;line-height:1;padding-top:1px;flex-shrink:0;}
+.alert-label{font-family:'DM Mono',monospace;font-size:10px;color:#93c5fd;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px;}
+.alert-text{color:#e0f2fe;font-size:12.5px;line-height:1.6;font-family:'Noto Serif SC',serif;}
+.alert-text em{background:rgba(147,197,253,0.28);color:#fff;}
+
+.masthead{background:var(--mast);padding:26px 32px 20px;position:relative;overflow:hidden;}
+.masthead::before{content:'';position:absolute;top:0;right:0;width:220px;height:100%;background:linear-gradient(90deg,transparent,rgba(180,83,9,0.10));}
+.mast-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;}
+.mast-brand{color:#f7eddb;font-family:'Noto Serif SC',serif;font-size:11px;letter-spacing:0.12em;opacity:0.7;}
+.mast-vol{font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:0.08em;}
+.mast-title{color:#fdf8f0;font-family:'Noto Serif SC',serif;font-size:25px;font-weight:900;line-height:1.25;}
+.mast-title em{font-style:normal;color:#fbbf24;background:none;padding:0;}
+.mast-subtitle{color:rgba(253,248,240,0.50);font-size:11.5px;margin-top:6px;font-family:'DM Mono',monospace;letter-spacing:0.06em;}
+
+.stats-bar{background:var(--accent);display:flex;}
+.stat-item{flex:1;padding:10px 14px;border-right:1px solid rgba(255,255,255,0.2);text-align:center;}
+.stat-item:last-child{border-right:none;}
+.stat-num{font-family:'DM Mono',monospace;font-size:20px;font-weight:500;color:#fff;display:block;line-height:1;}
+.stat-label{font-size:10px;color:rgba(255,255,255,0.72);letter-spacing:0.06em;margin-top:3px;display:block;}
+
+.context-bar{background:#1c1209;padding:16px 32px;border-bottom:2px solid var(--accent);}
+.ctx-label{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:10px;}
+.ctx-item{display:flex;gap:12px;margin-bottom:9px;align-items:flex-start;}
+.ctx-item:last-child{margin-bottom:0;}
+.ctx-who{font-family:'DM Mono',monospace;font-size:10px;color:#fbbf24;white-space:nowrap;padding-top:2px;min-width:80px;}
+.ctx-text{color:rgba(253,248,240,0.78);font-size:12px;line-height:1.55;}
+.ctx-text em{background:rgba(147,197,253,0.28);color:#fff;}
+.ctx-text .arrow{color:var(--accent);font-weight:700;}
+
+.verdict-bar{background:var(--accent);padding:14px 32px;}
+.verdict-label{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,0.60);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px;}
+.verdict-text{color:#fff;font-size:13.5px;line-height:1.6;font-family:'Noto Serif SC',serif;}
+.verdict-text em{background:rgba(255,255,255,0.22);color:#fff;}
+
+.section-hd{display:flex;align-items:center;gap:10px;padding:20px 32px 12px;}
+.section-num{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent);letter-spacing:0.1em;border:1px solid var(--accent);padding:2px 6px;border-radius:2px;}
+.section-title{font-family:'Noto Serif SC',serif;font-size:14px;font-weight:700;color:var(--ink);letter-spacing:0.04em;}
+.section-rule{flex:1;height:1px;background:var(--border);}
+
+.hero-wrap{padding:0 32px 8px;}
+.hero-card{background:var(--paper-warm);border:1px solid var(--border);border-top:4px solid var(--accent);border-radius:4px;overflow:hidden;}
+.hero-inner{padding:20px 22px 0;}
+.hero-pill-row{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;}
+.pill{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.08em;padding:2px 7px;border-radius:2px;font-weight:500;}
+.pill-hot{background:#fef2f2;color:var(--pill-hot);border:1px solid #fca5a5;}
+.pill-new{background:#eff6ff;color:var(--pill-new);border:1px solid #93c5fd;}
+.pill-data{background:#f0fdf4;color:var(--pill-data);border:1px solid #86efac;}
+.pill-spread{background:#faf5ff;color:var(--pill-spread);border:1px solid #d8b4fe;}
+.hero-title{font-family:'Noto Serif SC',serif;font-size:20px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:8px;}
+.hero-source{font-family:'DM Mono',monospace;font-size:10px;color:var(--ghost);margin-bottom:14px;}
+.catalyst-box{background:#fff;border-left:3px solid var(--accent);padding:9px 12px;margin-bottom:14px;font-size:12.5px;color:var(--ink);font-style:italic;}
+.data-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px;}
+.drow-4{background:var(--paper-deep);border-radius:3px;padding:10px 8px 8px;text-align:center;}
+.di-n{font-family:'DM Mono',monospace;font-size:17px;font-weight:500;color:var(--accent);display:block;line-height:1.1;}
+.di-l{font-size:10px;color:var(--ghost);margin-top:3px;display:block;}
+.hero-body{font-size:13px;line-height:1.7;color:var(--ink-light);padding-bottom:16px;}
+.hero-body p{margin-bottom:8px;}
+.hero-body strong{color:var(--ink);font-weight:700;}
+.chip-row{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 16px;}
+.chip{font-family:'DM Mono',monospace;font-size:10px;background:var(--paper-deep);border:1px solid var(--border);color:var(--ink-light);padding:3px 8px;border-radius:3px;}
+.chip.p{background:var(--accent-light);border-color:#fcd34d;color:var(--accent-deep);font-weight:500;}
+.chip.p::before{content:'★ ';font-size:9px;}
+.therefore-block{background:var(--accent);padding:12px 22px;display:flex;gap:10px;align-items:flex-start;}
+.tb-label{font-family:'DM Mono',monospace;font-size:11px;color:#fcd34d;white-space:nowrap;padding-top:1px;font-weight:500;}
+.tb-text{color:#fff;font-size:13px;line-height:1.55;}
+
+.sig-grid{padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.sig-card{background:var(--paper-warm);border:1px solid var(--border);border-top:3px solid var(--pill-new);border-radius:4px;overflow:hidden;}
+.sig-card.hot{border-top-color:var(--pill-hot);}
+.sig-card.orange{border-top-color:var(--accent);}
+.sig-card.green{border-top-color:var(--pill-green);}
+.sig-card.purple{border-top-color:var(--pill-spread);}
+.sig-inner{padding:14px 14px 0;}
+.sig-title{font-family:'Noto Serif SC',serif;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.35;}
+.sig-source{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--ghost);margin-bottom:9px;}
+.sig-body{font-size:12px;line-height:1.65;color:var(--ink-light);padding-bottom:11px;}
+.sig-body strong{color:var(--ink);}
+.sig-body p{margin-bottom:7px;}
+.sig-chips{padding:0 14px 10px;display:flex;gap:5px;flex-wrap:wrap;}
+.sig-therefore{display:flex;gap:8px;padding:9px 14px;background:var(--paper-deep);align-items:flex-start;}
+.sig-therefore.orange{background:var(--accent-light);}
+.sig-therefore.hot{background:#fef2f2;}
+.sig-therefore.green{background:#f0fdf4;}
+.sig-therefore.purple{background:#faf5ff;}
+.sl{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent);white-space:nowrap;padding-top:1px;font-weight:500;}
+.st2{font-size:11.5px;color:var(--ink-light);line-height:1.5;}
+
+.bg-grid{padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.bg-card{background:var(--paper-warm);border:1px solid var(--border);border-left:3px solid var(--border);border-radius:4px;padding:13px 14px;}
+.bg-card.accent-l{border-left-color:var(--accent);}
+.bg-card.blue-l{border-left-color:var(--pill-new);}
+.bg-card.green-l{border-left-color:var(--pill-green);}
+.bg-card.purple-l{border-left-color:var(--pill-spread);}
+.bg-card.red-l{border-left-color:var(--pill-hot);}
+.bg-card.gray-l{border-left-color:var(--ghost);}
+.bg-tag{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--ghost);margin-bottom:5px;}
+.bg-title{font-family:'Noto Serif SC',serif;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.35;}
+.bg-body{font-size:11.5px;line-height:1.6;color:var(--ink-light);}
+.bg-chips{margin-top:8px;display:flex;gap:4px;flex-wrap:wrap;}
+
+.watch-wrap{padding:0 32px;}
+.watch-table{width:100%;border-collapse:collapse;background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;overflow:hidden;font-size:12px;}
+.watch-table thead tr{background:var(--mast);}
+.watch-table thead th{color:rgba(253,248,240,0.65);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.08em;padding:9px 12px;text-align:left;font-weight:400;}
+.watch-table tbody tr{border-bottom:1px solid var(--border);}
+.watch-table tbody tr:last-child{border-bottom:none;}
+.watch-table tbody tr:hover{background:var(--paper-deep);}
+.watch-table td{padding:10px 12px;vertical-align:top;color:var(--ink-light);line-height:1.55;}
+.watch-table td:first-child{color:var(--ink);font-weight:500;font-size:12.5px;}
+.node-red{font-family:'DM Mono',monospace;font-size:10px;background:#fef2f2;color:var(--pill-hot);border:1px solid #fca5a5;padding:1px 6px;border-radius:2px;display:inline-block;}
+.node-amber{font-family:'DM Mono',monospace;font-size:10px;background:var(--accent-light);color:var(--accent-deep);border:1px solid #fcd34d;padding:1px 6px;border-radius:2px;display:inline-block;}
+.node-green{font-family:'DM Mono',monospace;font-size:10px;background:#f0fdf4;color:var(--pill-green);border:1px solid #86efac;padding:1px 6px;border-radius:2px;display:inline-block;}
+
+.ticker-grid{padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.ticker-card{background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;display:flex;overflow:hidden;}
+.ticker-left{background:var(--mast);padding:14px;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:82px;}
+.ticker-name{font-family:'Noto Sans SC',sans-serif;font-size:13px;font-weight:700;color:#fdf8f0;text-align:center;line-height:1.3;margin-bottom:6px;}
+.ticker-count{font-family:'DM Mono',monospace;font-size:30px;font-weight:500;color:var(--accent);line-height:1;}
+.ticker-unit{font-family:'DM Mono',monospace;font-size:9px;color:rgba(253,248,240,0.40);margin-top:2px;}
+.ticker-right{padding:12px 13px;flex:1;}
+.ticker-logic{font-size:11.5px;color:var(--ink-light);line-height:1.58;margin-bottom:7px;}
+.ticker-source{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--ghost);}
+
+.gloss-wrap{padding:0 32px 32px;}
+.gloss-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.gc{background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;padding:12px 14px;}
+.gc-term{font-family:'DM Mono',monospace;font-size:12px;color:var(--accent-deep);font-weight:500;display:block;margin-bottom:5px;}
+.gc-def{font-size:11.5px;color:var(--ink-light);line-height:1.6;margin-bottom:6px;}
+.gc-why{font-size:11px;color:var(--ink-light);background:var(--paper-deep);border-radius:2px;padding:5px 8px;line-height:1.55;}
+.gc-why strong{color:var(--accent);}
+
+.footer{background:var(--mast);padding:14px 32px;display:flex;justify-content:space-between;align-items:center;}
+.footer-brand{font-family:'Noto Serif SC',serif;font-size:12px;color:rgba(253,248,240,0.45);}
+.footer-ts{font-family:'DM Mono',monospace;font-size:10px;color:rgba(253,248,240,0.30);letter-spacing:0.06em;}
+.sentiment-bar{background:var(--paper-warm);margin:12px 32px;border:1px solid var(--border);border-top:3px solid var(--accent);padding:18px 22px;border-radius:4px}.sentiment-bar .ctx-label{color:var(--accent)}.sentiment-bar .ctx-who{color:var(--accent-deep);min-width:88px}.sentiment-bar .ctx-text{color:var(--ink-light)}.sentiment-bar a,.hero-source a,.sig-source a,.context-bar a{color:inherit;text-decoration:underline;text-underline-offset:3px}.sentiment-bar .ctx-text em{color:#1e40af}.ctx-meta{display:block;color:var(--ghost);font-size:10px;margin-bottom:3px}.sig-body p{margin-bottom:10px}.bg-body p{margin-bottom:7px}@media(max-width:600px){.sentiment-bar{margin:10px 16px;padding:14px}.ctx-item{display:block}.ctx-who{display:block;margin-bottom:4px}.data-row{flex-wrap:wrap}.drow-4{min-width:50%;}.mast-title{font-size:23px}}
+
+@media(max-width:600px){.sig-grid,.bg-grid,.ticker-grid,.gloss-grid{grid-template-columns:1fr}.sig-grid,.bg-grid,.ticker-grid{padding-left:16px;padding-right:16px}.gloss-wrap{padding:0 16px 24px}.watch-wrap{padding:0 16px;overflow-x:auto}.watch-table{min-width:640px}.section-hd{padding-left:16px;padding-right:16px}.hero-wrap{padding-left:16px;padding-right:16px}.hero-inner{padding:16px 16px 0}.footer{display:block}.footer-brand{margin-top:6px;font-size:10px}}
+.hero-body a,.bg-body a{color:var(--accent-deep);text-underline-offset:2px}
+.verdict-text a{color:inherit;text-underline-offset:2px}</style>
+</head>
+
+<body>
+<div class="alert-bar"><div class="alert-icon">▤</div><div><div class="alert-label">■ 今日操盘策略</div><div class="alert-text">周三盘后已把这次回落视作近期最明确的进场窗口，多只指数的日线与不同周期同时出现底部信号，周五主要指数单日反弹超过 3%，为此前的低点判断再添一项依据。<em>遇到极端下跌，按事先设定的条件行动</em>，以免跌势越急，越难执行原来的交易安排。</div></div></div>
+<div class="masthead"><div class="mast-top"><span class="mast-brand">产业投研日报</span><span class="mast-vol">VOL.141</span></div><div class="mast-title">机器人开始用真机反馈修正动作，关节驱动方案开源</div><div class="mast-subtitle">2026.11.29 · 周日复盘 · 11 月 27 日为最近交易日</div></div>
+<div class="verdict-bar"><div class="verdict-label">■ 今日判断</div><div class="verdict-text">周五沪指涨 3.73%，创业板指涨 11.61%。国常会当天提出加力发挥“国家队”稳市作用，进一步优化中央汇金的类平准基金功能。下周可看成交能否承接周五的普涨。机器人方面，同一个模型在相同的真机基准上换用另一套执行框架，平均得分从 66% 升至 97%。下一步看它能否在抓取失败或物体移动后自主重试，以及这种能力换工位后还剩多少。国网特高压设备招标已发出，换流变、换流阀和组合电器供应商的份额要等中标公示。 <a href="https://www.thepaper.cn/newsDetail_forward_34574315" target="_blank" rel="noopener noreferrer">周五收盘</a> ／ <a href="https://www.audit.gov.cn/n4/n18/c10834081/content.html" target="_blank" rel="noopener noreferrer">国常会消息</a></div></div>
+<div class="section-hd"><span class="section-num">HERO</span><span class="section-title">今日主线</span><div class="section-rule"></div></div>
+<div class="hero-wrap"><div class="hero-card"><div class="hero-inner">
+<div class="hero-pill-row"><span class="pill pill-data">机器人控制</span></div>
+<div class="hero-title">同一机器人模型换执行框架，真机任务平均得分从 66% 升至 97%</div>
+<div class="hero-source"><a href="https://robocurve.org/blog/codex-vs-inspect-robots/" target="_blank" rel="noopener noreferrer">Robocurve 真机对照</a> ／ <a href="https://arxiv.org/abs/2611.09892" target="_blank" rel="noopener noreferrer">苹果 AMP1 论文</a> ／ <a href="https://arxiv.org/abs/2611.29240" target="_blank" rel="noopener noreferrer">Tacinf 论文</a> ／ <a href="https://docs.banana-pi.org/en/BPI-JC10/BananaPi_BPI-JC10" target="_blank" rel="noopener noreferrer">香蕉派开发文档</a></div>
+<div class="catalyst-box">Robocurve 公布同模型真机对照，两套框架各运行 120 次。峰岹科技与香蕉派推出开源关节模组驱动器，开发者可用公开文档和代码搭建伺服控制样机。</div>
+<div class="hero-body">
+<p>机器人抓取时如果没夹稳，接着执行后一步可能把东西放错位置。执行框架负责把高层指令交给动作模块，再把现场状态传回模型，供模型决定补做哪一步。Robocurve 11 月 22 日公布的对照使用同一个 GPT-6.2 Astra，在同套真机基准上比较两种框架，平均得分分别为 66% 和 97%。这里计算的是任务平均得分。两套框架的运动接口也有差异。团队在扶正瓶子的单项实验中，把改进的运动工具移植到另一套框架后，该框架也做完了全部 10 次。换物料、夹爪或本体后的表现还要另测。</p><p>苹果团队 11 月 24 日更新了 AMP1 的真机实验结果。模型用视频和示教学习动作，再依据真实交互数据调整策略。12 项真实操作任务各跑 9 次，AMP1 完成 104 次。这个数字对应苹果自己的任务和设备。工厂如果要测试类似方案，可以用同一工位记录首轮成功率、恢复时间和需要人接手的次数，再折算成每班实际完成的任务数。</p><p>触觉采集也在试着减少对整机遥操作的依赖。Tacinf 团队用装有同款夹爪的手持设备补采示教，把它与仿真和遥操作数据合用。在物体位置与实例都随机变化的试验中，论文报告平均成功率由 20% 提高到 60%。这个结果限于论文任务。后续采购要看数据能否跨夹爪和工位复用，以及加入触觉后，打滑、夹力过大等具体失误能减少多少。</p><p>关节一端要接住上层不断修正的动作。峰岹科技与香蕉派的 BPI-JC10 使用峰岹的 FU7512L 电机控制芯片，公开资料覆盖硬件与固件。整机团队可以据此测试位置反馈和总线通信，再看负载变化时重复定位、温升和故障恢复是否满足要求。峰岹科技可跟踪芯片和方案从开发套件走向整机选型的进度。福莱新材若要把触觉样品变成持续供货，还需看客户是否复购，以及传感器在高频抓取下的寿命表现。</p>
+</div><div class="chip-row"><span class="chip p">峰岹科技</span><span class="chip p">福莱新材</span></div></div></div></div>
+<div class="context-bar sentiment-bar"><div class="ctx-label">■ 市场声音</div>
+<div class="ctx-item"><div class="ctx-who">本土公众号</div><div class="ctx-text"><span class="ctx-meta">财闻 · 11 月 28 日 12:46 转述</span>财闻转述小米汽车的世界模型 2.0 发布消息，提到车载多视角场景生成、机器人场景和闭环仿真。小米称已把模型用于自家合成数据和仿真测试。对机器人团队，仿真可用来反复生成遮挡和摆放变化，能否省去真机补采，还要用相同动作在真实工位比较。 <a href="https://mp.weixin.qq.com/s?__biz=Mzk2NDcxMjgyMg==&amp;mid=2247632724&amp;idx=2&amp;sn=f7dfbf8fd7fa99f41443501a9dbf4fb5" target="_blank" rel="noopener noreferrer">财闻文章</a></div></div>
+<div class="ctx-item"><div class="ctx-who">外资机构</div><div class="ctx-text"><span class="ctx-meta">高盛 11 月 26 日报告 · 智通财经 11 月 27 日转述</span>高盛预计中国人形机器人将逐步从实验室和数据工厂走向工业、仓储及商业服务。早期设备可用于试验，与商业客户按月或按任务付费是两种需求。看工业客户是否扩大试点，可以跟踪同一工位的长时间运转、追加采购和服务合同。 <a href="https://finance.sina.com.cn/stock/t/2026-11-27/doc-inkaczqh7819279.shtml" target="_blank" rel="noopener noreferrer">智通财经转述，经新浪财经刊载</a></div></div>
+<div class="ctx-item"><div class="ctx-who">海外媒体</div><div class="ctx-text"><span class="ctx-meta">路透社 · 11 月 27 日纽约收盘</span>路透社报道，感恩节后美股只有半日交易，成交偏淡，前期跌幅较大的 AI 股参与反弹。当天的报价给出了假期前后的风险偏好变化。下一次完整交易时段可观察科技股成交是否恢复，以及上涨能否从前期下跌最深的个股扩散。 <a href="https://ca.investing.com/news/economy-news/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week-4983613" target="_blank" rel="noopener noreferrer">路透社报道</a></div></div>
+</div>
+<div class="section-hd"><span class="section-num">SIGNAL</span><span class="section-title">今日信号</span><div class="section-rule"></div></div>
+<div class="sig-grid">
+<div class="sig-card hot"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-data">特高压设备</span></div><div class="sig-title">国网第六批特高压设备招标覆盖两条直流工程</div><div class="sig-source"><a href="https://datadianli.com/calendar/analysis/ff1e0797d6d2de56a6681e50543ec880358f192da9cec30b612cfc20866fd219" target="_blank" rel="noopener noreferrer">国网招标公告镜像</a> ／ 东吴电新 11 月 28 日点评</div><div class="sig-body"><p>国家电网于 11 月 27 日发布第六批招标，主要直流项目包括南疆送川渝和巴丹吉林送四川，交流侧涉及川渝主网架加强及赣江至赣南等项目。公告列出 166 个合同包，计划 12 月 21 日开标。东吴电新按本年同类设备中标单价测算，本批约 240 亿元。</p><p>换流阀承担交直流转换，换流变接在交流系统与换流阀之间，交流侧还需采购高压组合电器。阀及直流控制保护可跟踪许继电气、国电南瑞，换流变看中国西电，交流组合电器看平高电气。该批招标的规模先由中标报价和供应商份额验证，随后再按各条线路的施工与验收节点判断收入节奏。</p></div></div><div class="sig-chips"><span class="chip p">许继电气</span><span class="chip p">国电南瑞</span><span class="chip p">中国西电</span><span class="chip p">平高电气</span></div></div>
+<div class="sig-card purple"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-data">磷化铟光芯片</span></div><div class="sig-title">光迅科技法国子公司拟许可光芯片技术，对价最高 3 亿美元</div><div class="sig-source"><a href="https://static.cninfo.com.cn/finalpage/2026-11-28/1225692982.PDF" target="_blank" rel="noopener noreferrer">光迅科技合作公告</a> ／ <a href="https://www.cfi.net.cn/p20261127002336.html" target="_blank" rel="noopener noreferrer">股东会通知</a></div><div class="sig-body"><p>光迅科技董事会 11 月 27 日通过法国控股子公司合作议案。拟许可 6 项专利和专有技术，同时提供设备租赁、人员与技术支持。初始对价 2.5 亿美元，其中 2,000 万美元须在交割满 18 个月且满足约定条件后支付。最高另有 5,000 万美元，与指定产品认证、量产发货及商业交付挂钩。</p><p>许可方保留专利所有权，可继续自用。交易尚待股东会审议及各方完成内部决策，临时股东会拟于 12 月 14 日召开。投产和商业交付是后续款项的触发条件，交易进度可从签署、交割和验收分别跟踪。</p></div></div><div class="sig-chips"><span class="chip p">光迅科技</span></div></div>
+<div class="sig-card green"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-data">海洋工程</span></div><div class="sig-title">海油工程正式签署卡塔尔海工总包合同</div><div class="sig-source"><a href="https://www.cnoocengineering.com/tzzgx/ggxx/202611/P020261120608909369256.pdf" target="_blank" rel="noopener noreferrer">海油工程合同公告</a></div><div class="sig-body"><p>海油工程披露，已正式签署卡塔尔能源 MM-EPIC2 项目总包合同，金额约 8 亿美元，工期 66 个月。工作范围包括设计、采购、建造、海上安装与调试，并涉及逾 100 公里的海管、电缆和脐带缆铺设及安装。合同约定按实际进度按月付款。</p><p>总包先进入设计与采购，船机需求主要在海上施工阶段兑现。长工期下，合同额会随执行进度分期释放。可跟踪采购与建造节点、海上作业窗口和分月回款，结合钢材及船机成本估计项目利润。</p></div></div><div class="sig-chips"><span class="chip p">海油工程</span></div></div>
+<div class="sig-card orange"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-data">宽基调样</span></div><div class="sig-title">上证 50 将纳入拓荆科技，科创 50 将纳入长鑫科技</div><div class="sig-source"><a href="https://www.sse.com.cn/market/sseindex/diclosure/c/c_20261127_10839235.shtml" target="_blank" rel="noopener noreferrer">上交所调样公告</a></div><div class="sig-body"><p>上交所与中证指数公布定期调整结果，12 月 11 日收市后生效。上证 50 此次调入拓荆科技、长飞光纤和源杰科技等公司。科创 50 调入长鑫科技、华峰测控、仕佳光子等公司。拓荆科技对应薄膜沉积设备，华峰测控对应半导体测试设备，长鑫科技对应存储芯片。</p><p>跟踪基金会按各自持仓与新权重调整组合。再平衡窗口可观察尾盘成交和执行后的量价变化，后续经营弹性仍要看各家公司自己的客户验收、产品放量和毛利率。</p></div></div><div class="sig-chips"><span class="chip p">拓荆科技</span><span class="chip p">长飞光纤</span><span class="chip p">源杰科技</span><span class="chip p">长鑫科技</span><span class="chip p">华峰测控</span><span class="chip p">仕佳光子</span></div></div>
+</div>
+<div class="section-hd"><span class="section-num">BRIEFING</span><span class="section-title">背景扩散</span><div class="section-rule"></div></div>
+<div class="bg-grid">
+<div class="bg-card"><div class="bg-tag">算力建设 · 地方规划</div><div class="bg-title">广东鼓励算力中心优先使用国产算力芯片</div><div class="bg-body">广东省政务服务和数据管理局、省发展改革委印发算力发展规划，提出扩大国产算力芯片应用规模。集群交付还需要服务器、互联和软件适配。采购公告出来后，可以分开看招标对芯片与集群的要求，以及整机是进场验收还是已投入稳定运行。 <a href="https://www.shanwei.gov.cn/swggzy/zcfg/cqjy/content/post_1315266.html" target="_blank" rel="noopener noreferrer">广东算力规划</a></div></div>
+<div class="bg-card"><div class="bg-tag">机器人软件 · 开源鸿蒙技术大会</div><div class="bg-title">RoboOH 2.0 在南京发布</div><div class="bg-body">开源鸿蒙社区在 11 月 28 日大会发布具身智能操作系统 RoboOH 2.0，适配范围包括双足、四足和轮式等本体。对开发团队，统一接口有机会减少模型和设备重复接线的工作。后续观察哪些平台公开适配，硬件更换后能否保留已有的运动控制和数据采集流程。 <a href="https://hmos.ithome.com/archiver/1/033/980.htm" target="_blank" rel="noopener noreferrer">大会发布报道</a></div></div>
+<div class="bg-card"><div class="bg-tag">北美零售 · 假日消费</div><div class="bg-title">美国黑五线上支出达 131 亿美元</div><div class="bg-body">Adobe 统计，感恩节当天美国线上支出约 71 亿美元，黑五约 131 亿美元。来自 AI 工具的零售网站访问也在增长，访问量反映的是导流。零售商还要看这些访问的转化率与退货率，尤其是消费者从比价进入购物车后，最终在哪家商户付款。 <a href="https://business.adobe.com/resources/holiday-shopping-report/2026/table/spending-on-key-dates.html" target="_blank" rel="noopener noreferrer">Adobe 假日购物数据</a> ／ <a href="https://apnews.com/article/21e10113de5d5941024b3220bec29433" target="_blank" rel="noopener noreferrer">美联社报道</a></div></div>
+<div class="bg-card"><div class="bg-tag">锂电排产 · 样本调查</div><div class="bg-title">鑫椤预计样本电池厂 12 月排产环比下降</div><div class="bg-body">鑫椤排产调查中，电池样本的环比降幅大于磷酸铁锂、负极和隔膜样本。各材料覆盖的企业范围不同，电池和材料两组排产需要分别读。电解液排产与电池更接近，若去库存延续，可跟踪原料采购间隔、现货成交和下一轮排产修订。</div></div>
+<div class="bg-card"><div class="bg-tag">工业金属 · 国盛有色周报</div><div class="bg-title">钨大厂采购托价，粉末企业采购仍以刚需为主</div><div class="bg-body">国盛有色跟踪到黑钨精矿及仲钨酸铵报价走强，部分主流企业入场收购，下游粉末企业补库意愿仍有限。年底看矿端报价能否形成成交，以及硬质合金和钨加工订单能否跟进。原料报价上涨时，章源钨业、厦门钨业等公司的表现还取决于实际采购价、加工费和库存成本。</div><div class="bg-chips"><span class="chip p">章源钨业</span><span class="chip p">厦门钨业</span></div></div>
+<div class="bg-card"><div class="bg-tag">光通信 · 三季报与订单观察</div><div class="bg-title">高速光模块放量后，海外需求看下一轮资本开支</div><div class="bg-body">中际旭创三季报将增长归因于高端光模块销量增加。海外客户明年的资本开支安排将影响端口扩容和提速节奏，供应商的利润还取决于高速品种的出货结构及良率。可以对照客户的新年度指引与公司发货，再观察排期是否延长。 <a href="https://static.cninfo.com.cn/finalpage/2026-10-30/1225643953.PDF" target="_blank" rel="noopener noreferrer">中际旭创三季报</a></div><div class="bg-chips"><span class="chip p">中际旭创</span></div></div>
+<div class="bg-card"><div class="bg-tag">机器人 · 股东会日程</div><div class="bg-title">特斯拉股东会安排在北京时间 12 月 4 日清晨</div><div class="bg-body">公司代理材料列出的会议时间为美国中部时间 12 月 3 日 15:00。机器人相关更新可留意演示是否披露工位条件、动作循环次数及人工介入。若会议提供客户或产线信息，再跟踪试用批次和交付时点。 <a href="https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm" target="_blank" rel="noopener noreferrer">SEC 代理材料</a></div></div>
+</div>
+<div class="section-hd"><span class="section-num">WATCH LIST</span><span class="section-title">跟踪变量</span><div class="section-rule"></div></div>
+<div class="watch-wrap"><table class="watch-table"><thead><tr><th>跟踪对象</th><th>验证时间</th><th>向上变化</th><th>风险变化</th><th>观察重点</th></tr></thead><tbody>
+<tr><td>A 股反弹</td><td>11 月 30 日起</td><td>成交延续，主要指数维持周五涨幅</td><td>高开后缩量回落</td><td>收盘、成交及上涨板块范围</td></tr>
+<tr><td>机器人真机任务</td><td>下一轮真机评测</td><td>换物料后仍能自主重试</td><td>失败后仍需频繁接管</td><td>每班作业次数、介入频率与恢复时间</td></tr>
+<tr><td>特高压设备</td><td>开标至中标公示</td><td>重点设备明确中标方和交期</td><td>部分标包重招，项目批次延后</td><td>换流阀、换流变、组合电器的报价和份额</td></tr>
+<tr><td>光迅技术许可</td><td>12 月 14 日及之后</td><td>股东会通过，按条款交割</td><td>签约或产品认证迟延</td><td>付款、认证与首次商业交付</td></tr>
+<tr><td>宽基调样</td><td>12 月 11 日收市</td><td>基金按新权重完成调整</td><td>尾盘成交短时集中</td><td>生效日成交和后一交易日承接</td></tr>
+</tbody></table></div>
+<div class="section-hd"><span class="section-num">TICKER</span><span class="section-title">公司跟踪</span><div class="section-rule"></div></div>
+<div class="ticker-grid">
+<div class="ticker-card"><div class="ticker-left"><div class="ticker-name">峰岹科技</div></div><div class="ticker-right"><div class="ticker-logic">看开源驱控方案进入整机选型后的验证及芯片供货。</div><div class="ticker-source">关节驱动器</div></div></div>
+<div class="ticker-card"><div class="ticker-left"><div class="ticker-name">光迅科技</div></div><div class="ticker-right"><div class="ticker-logic">跟踪法国子公司签约、交割及分段付款。</div><div class="ticker-source">合作公告</div></div></div>
+<div class="ticker-card"><div class="ticker-left"><div class="ticker-name">平高电气</div></div><div class="ticker-right"><div class="ticker-logic">跟踪高压组合电器标包的中标份额、价格和交付。</div><div class="ticker-source">特高压招标</div></div></div>
+<div class="ticker-card"><div class="ticker-left"><div class="ticker-name">海油工程</div></div><div class="ticker-right"><div class="ticker-logic">观察卡塔尔总包进入采购与建造后的回款节奏。</div><div class="ticker-source">合同公告</div></div></div>
+</div>
+<div class="section-hd"><span class="section-num">GLOSSARY</span><span class="section-title">新词速查</span><div class="section-rule"></div></div>
+<div class="gloss-wrap"><div class="gloss-grid">
+<div class="gc"><div class="gc-term">机器人执行框架</div><div class="gc-def">在模型与设备之间管理任务步骤、记录状态并接回执行反馈的软件。</div><div class="gc-why">同一个模型使用不同的状态检查和重试方法，完成长任务的表现可能不同。</div></div>
+<div class="gc"><div class="gc-term">手持示教</div><div class="gc-def">操作者用手持工具演示动作，同时记录视角、位置或接触信息。</div><div class="gc-why">用与真机相同的夹爪补采数据，可检验示教能否直接用于实际工位。</div></div>
+</div></div>
+<div class="footer"><div class="footer-ts">VOL.141 · 2026.11.29 · 信息截至22:30</div><div class="footer-brand">公开资料与交流内容整理，预测及调研口径见各栏。</div></div>
+</body></html>
