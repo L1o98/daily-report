@@ -1,307 +1,629 @@
 <!DOCTYPE html>
-
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>产业投研日报 VOL.154 · 2026.12.15</title>
+<title>产业投研日报 VOL.155 · 2026.12.16</title>
 <style>
 :root{
-  --ink:#2c1810;--ink-light:#5a3e35;--ghost:#9e8878;
-  --paper:#f7f4ef;--paper-warm:#f0ebe0;--paper-deep:#e8dfd0;--border:#d8cfc0;
-  --mast:#3b1a06;--accent:#b45309;--accent-light:#f7eddb;--accent-deep:#92400e;
+  --ink:#2c1810;--ink-light:#5a3e35;--ghost:#6f5b49;
+  --paper:#f7f4ef;--paper-warm:#fffdf8;--paper-deep:#f1eade;--border:#d8cfc0;
+  --mast:#392014;--accent:#99430c;--accent-light:#f7eddb;--accent-deep:#803506;
   --pill-hot:#dc2626;--pill-new:#1d4ed8;--pill-spread:#7c3aed;--pill-data:#0f766e;--pill-green:#15803d;
 }
 *{box-sizing:border-box;margin:0;padding:0;}
-body{background:var(--paper);color:var(--ink);font-family:'Noto Sans SC',sans-serif;font-size:13px;line-height:1.65;max-width:860px;margin:0 auto;}
+body{background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.65;max-width:940px;margin:0 auto;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}
 em{font-style:normal;background:rgba(147,197,253,0.30);padding:0 4px;border-radius:3px;color:#1e40af;font-weight:500;}
 
-.alert-bar{background:#1e3a5f;padding:13px 32px;display:flex;align-items:flex-start;gap:12px;border-bottom:2px solid #3b82f6;}
-.alert-icon{font-size:18px;line-height:1;padding-top:1px;flex-shrink:0;}
-.alert-label{font-family:'DM Mono',monospace;font-size:10px;color:#93c5fd;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px;}
-.alert-text{color:#e0f2fe;font-size:12.5px;line-height:1.6;font-family:'Noto Serif SC',serif;}
-.alert-text em{background:rgba(147,197,253,0.28);color:#fff;}
-
-.masthead{background:var(--mast);padding:26px 32px 20px;position:relative;overflow:hidden;}
+.masthead{background:var(--mast);padding:22px 32px;position:relative;overflow:hidden;}
 .masthead::before{content:'';position:absolute;top:0;right:0;width:220px;height:100%;background:linear-gradient(90deg,transparent,rgba(180,83,9,0.10));}
 .mast-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;}
-.mast-brand{color:#f7eddb;font-family:'Noto Serif SC',serif;font-size:11px;letter-spacing:0.12em;opacity:0.7;}
-.mast-vol{font-family:'DM Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:0.08em;}
-.mast-title{color:#fdf8f0;font-family:'Noto Serif SC',serif;font-size:25px;font-weight:900;line-height:1.25;}
-.mast-title em{font-style:normal;color:#fbbf24;background:none;padding:0;}
-.mast-subtitle{color:rgba(253,248,240,0.50);font-size:11.5px;margin-top:6px;font-family:'DM Mono',monospace;letter-spacing:0.06em;}
+.mast-brand{color:#f7e5ca;font-family:"Songti SC","STSong",serif;font-size:12px;letter-spacing:0.12em;}
+.mast-vol{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:#ffd98c;letter-spacing:0.08em;}
+.mast-title{color:#fdf8f0;font-family:"Songti SC","STSong",serif;font-size:27px;font-weight:900;line-height:1.42;text-wrap:balance;}
+.mast-title .headline-tail{display:inline-block;}
+.mast-title .headline-tail + .headline-tail{margin-left:0.35em;}
+.mast-subtitle{color:#f7e5ca;font-size:12px;margin-top:6px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:0.06em;}
 
-.context-bar{background:#1c1209;padding:16px 32px;border-bottom:2px solid var(--accent);}
-.ctx-label{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:10px;}
-.ctx-item{display:flex;gap:12px;margin-bottom:9px;align-items:flex-start;}
-.ctx-item:last-child{margin-bottom:0;}
-.ctx-who{font-family:'DM Mono',monospace;font-size:10px;color:#fbbf24;white-space:nowrap;padding-top:2px;min-width:80px;}
-.ctx-text{color:rgba(253,248,240,0.78);font-size:12px;line-height:1.55;}
-.ctx-text em{background:rgba(147,197,253,0.28);color:#fff;}
-.ctx-text .arrow{color:var(--accent);font-weight:700;}
+.verdict-bar{background:#f6ead7;border-bottom:1px solid var(--border);padding:18px 32px;}
+.verdict-label{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;font-weight:600;color:#853404;letter-spacing:0.05em;margin-bottom:6px;}
+.verdict-text{color:#351a08;font:400 16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif;text-wrap:pretty;}
+.verdict-text em{background:rgba(147,197,253,0.30);color:#1e40af;}
+.verdict-text a{color:#803506;text-underline-offset:2px;}
 
-.verdict-bar{background:var(--accent);padding:14px 32px;}
-.verdict-label{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,0.60);letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px;}
-.verdict-text{color:#fff;font-size:12.5px;line-height:1.6;font-family:'Noto Serif SC',serif;white-space:pre-line;}
-.verdict-text em{background:rgba(255,255,255,0.22);color:#fff;}
+.jump{display:grid;grid-template-columns:repeat(7,1fr);padding-inline:20px;background:#fffdf8;border-block:1px solid var(--border);font:500 14px/1.4 "PingFang SC","Microsoft YaHei",sans-serif;}
+.jump a{color:#663016;text-align:center;padding-block:12px;text-decoration:none;}
+.jump a:hover,.jump a:focus-visible,.jump a:active{color:#3b1a06;background:#f6ead7;text-decoration:underline;text-underline-offset:4px;}
+.jump a:focus-visible{outline-offset:-3px;}
 
-.section-hd{display:flex;align-items:center;gap:10px;padding:20px 32px 12px;}
-.section-num{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent);letter-spacing:0.1em;border:1px solid var(--accent);padding:2px 6px;border-radius:2px;}
-.section-title{font-family:'Noto Serif SC',serif;font-size:14px;font-weight:700;color:var(--ink);letter-spacing:0.04em;}
+.alert-bar{background:#edf2f6;border-bottom:1px solid #cedae3;padding:14px 32px;display:flex;align-items:flex-start;gap:12px;}
+.alert-icon{display:none;}
+.alert-label{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;font-weight:600;color:#22476b;letter-spacing:0.05em;margin-bottom:4px;}
+.alert-text{color:#213b54;font:14px/1.7 "PingFang SC","Microsoft YaHei",sans-serif;}
+.alert-text em{background:#d6e6f4;color:#173f6c;}
+.alert-text a{color:#173f6c;text-underline-offset:3px;}
+
+.section-hd{display:flex;align-items:center;gap:10px;padding:22px 32px 12px;}
+.section-num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--accent);letter-spacing:0.02em;border:1px solid var(--accent);padding:2px 6px;border-radius:2px;white-space:nowrap;flex-shrink:0;}
+.section-title{font-family:"Songti SC","STSong",serif;font-size:20px;font-weight:700;color:var(--ink);letter-spacing:0.04em;text-wrap:balance;}
 .section-rule{flex:1;height:1px;background:var(--border);}
 
 .hero-wrap{padding:0 32px 8px;}
 .hero-card{background:var(--paper-warm);border:1px solid var(--border);border-top:4px solid var(--accent);border-radius:4px;overflow:hidden;}
-.hero-inner{padding:20px 22px 0;}
+.hero-inner{padding:20px 22px 6px;}
 .hero-pill-row{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap;}
-.pill{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:0.08em;padding:2px 7px;border-radius:2px;font-weight:500;}
+.pill{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:0.02em;padding:2px 8px;border-radius:2px;font-weight:500;}
 .pill-hot{background:#fef2f2;color:var(--pill-hot);border:1px solid #fca5a5;}
 .pill-new{background:#eff6ff;color:var(--pill-new);border:1px solid #93c5fd;}
 .pill-data{background:#f0fdf4;color:var(--pill-data);border:1px solid #86efac;}
 .pill-spread{background:#faf5ff;color:var(--pill-spread);border:1px solid #d8b4fe;}
-.hero-title{font-family:'Noto Serif SC',serif;font-size:20px;font-weight:700;color:var(--ink);line-height:1.3;margin-bottom:8px;}
-.hero-source{font-family:'DM Mono',monospace;font-size:10px;color:var(--ghost);margin-bottom:14px;}
-.catalyst-box{background:#fff;border-left:3px solid var(--accent);padding:9px 12px;margin-bottom:14px;font-size:12.5px;color:var(--ink);font-style:italic;}
+.hero-title{font-family:"Songti SC","STSong",serif;font-size:22px;font-weight:700;color:var(--ink);line-height:1.5;margin-bottom:12px;text-wrap:balance;}
 .data-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px;}
 .drow-4{background:var(--paper-deep);border-radius:3px;padding:10px 8px 8px;text-align:center;}
-.di-n{font-family:'DM Mono',monospace;font-size:17px;font-weight:500;color:var(--accent);display:block;line-height:1.1;}
-.di-l{font-size:10px;color:var(--ghost);margin-top:3px;display:block;}
-.hero-body{font-size:13px;line-height:1.7;color:var(--ink-light);padding-bottom:16px;}
-.hero-body p{margin-bottom:8px;}
+.di-n{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:17px;font-weight:600;color:var(--accent);display:block;line-height:1.2;}
+.di-l{font-size:12px;color:var(--ghost);margin-top:3px;display:block;}
+.hero-body{font-size:15px;line-height:1.75;color:#402b21;padding-bottom:6px;}
+.hero-body p{margin-block:10px;text-wrap:pretty;}
 .hero-body strong{color:var(--ink);font-weight:700;}
-.chip-row{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 16px;}
-.chip{font-family:'DM Mono',monospace;font-size:10px;background:var(--paper-deep);border:1px solid var(--border);color:var(--ink-light);padding:3px 8px;border-radius:3px;}
+.chip-row{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 14px;}
+.chip{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;background:var(--paper-deep);border:1px solid var(--border);color:var(--ink-light);padding:3px 8px;border-radius:3px;}
 .chip.p{background:var(--accent-light);border-color:#fcd34d;color:var(--accent-deep);font-weight:500;}
-.chip.p::before{content:'★ ';font-size:9px;}
-.therefore-block{background:var(--accent);padding:12px 22px;display:flex;gap:10px;align-items:flex-start;}
-.tb-label{font-family:'DM Mono',monospace;font-size:11px;color:#fcd34d;white-space:nowrap;padding-top:1px;font-weight:500;}
-.tb-text{color:#fff;font-size:13px;line-height:1.55;}
+.chip.p::before{content:'★ ';font-size:10px;}
+
+.context-bar{background:var(--paper-deep);padding:14px 18px;margin:0 32px 12px;border-radius:4px;}
+.sentiment-bar{background:var(--paper-warm);margin:14px 32px 8px;border:1px solid var(--border);border-top:3px solid var(--accent);padding:18px 22px;border-radius:4px;}
+.ctx-label{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;font-weight:600;color:var(--accent-deep);letter-spacing:0.05em;margin-bottom:10px;}
+.sentiment-bar .ctx-label{color:var(--accent);}
+.ctx-item{display:flex;gap:12px;margin-bottom:11px;align-items:flex-start;}
+.ctx-item:last-child{margin-bottom:0;}
+.ctx-who{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--accent-deep);white-space:nowrap;padding-top:2px;min-width:88px;font-weight:600;}
+.ctx-text{color:#402b21;font-size:14px;line-height:1.75;}
+.ctx-meta{display:block;color:var(--ghost);font-size:12px;margin-bottom:3px;}
+.ctx-text a{white-space:nowrap;}
 
 .sig-grid{padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-.sig-card{background:var(--paper-warm);border:1px solid var(--border);border-top:3px solid var(--pill-new);border-radius:4px;overflow:hidden;}
+.sig-card{background:var(--paper-warm);border:1px solid var(--border);border-top:3px solid var(--pill-new);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;}
 .sig-card.hot{border-top-color:var(--pill-hot);}
 .sig-card.orange{border-top-color:var(--accent);}
 .sig-card.green{border-top-color:var(--pill-green);}
 .sig-card.purple{border-top-color:var(--pill-spread);}
-.sig-inner{padding:14px 14px 0;}
-.sig-title{font-family:'Noto Serif SC',serif;font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.35;}
-.sig-source{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--ghost);margin-bottom:9px;}
-.sig-body{font-size:12px;line-height:1.65;color:var(--ink-light);padding-bottom:11px;}
+.sig-inner{padding:16px 16px 6px;flex:1;}
+.sig-title{font-family:"Songti SC","STSong",serif;font-size:17px;font-weight:700;color:var(--ink);margin-bottom:8px;line-height:1.5;text-wrap:balance;}
+.sig-body{font-size:14px;line-height:1.75;color:#402b21;padding-bottom:4px;}
 .sig-body strong{color:var(--ink);}
-.sig-body p{margin-bottom:7px;}
-.sig-chips{padding:0 14px 10px;display:flex;gap:5px;flex-wrap:wrap;}
-.sig-therefore{display:flex;gap:8px;padding:9px 14px;background:var(--paper-deep);align-items:flex-start;}
-.sig-therefore.orange{background:var(--accent-light);}
-.sig-therefore.hot{background:#fef2f2;}
-.sig-therefore.green{background:#f0fdf4;}
-.sig-therefore.purple{background:#faf5ff;}
-.sl{font-family:'DM Mono',monospace;font-size:10px;color:var(--accent);white-space:nowrap;padding-top:1px;font-weight:500;}
-.st2{font-size:11.5px;color:var(--ink-light);line-height:1.5;}
+.sig-body p{margin-block:8px;text-wrap:pretty;}
+.sig-chips{padding:0 16px 12px;display:flex;gap:5px;flex-wrap:wrap;}
+
+.hero-body a,.sig-body a,.ticker-source a,.bg-body a,.sentiment-bar a,.references a{color:#803506;text-underline-offset:0.2em;text-decoration-thickness:1px;}
+.hero-body a,.sig-body a{text-decoration-color:#b18156;}
+.hero-body a:hover,.sig-body a:hover{text-decoration-color:currentColor;}
+.references{border-top:1px solid var(--border);padding:6px 0 10px;color:#70380d;font-size:13px;margin-top:6px;}
+.references summary{cursor:pointer;padding:4px 0;}
+.references .hero-source,.references .sig-source{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--ghost);margin:5px 0;line-height:1.9;}
+.references a{display:inline-block;}
 
 .bg-grid{padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
-.bg-card{background:var(--paper-warm);border:1px solid var(--border);border-left:3px solid var(--border);border-radius:4px;padding:13px 14px;}
+.bg-card{background:var(--paper-warm);border:1px solid var(--border);border-left:3px solid var(--border);border-radius:4px;padding:14px 16px;}
 .bg-card.accent-l{border-left-color:var(--accent);}
 .bg-card.blue-l{border-left-color:var(--pill-new);}
 .bg-card.green-l{border-left-color:var(--pill-green);}
 .bg-card.purple-l{border-left-color:var(--pill-spread);}
-.bg-card.red-l{border-left-color:var(--pill-hot);}
-.bg-card.gray-l{border-left-color:var(--ghost);}
-.bg-tag{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--ghost);margin-bottom:5px;}
-.bg-title{font-family:'Noto Serif SC',serif;font-size:13px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.35;}
-.bg-body{font-size:11.5px;line-height:1.6;color:var(--ink-light);}
-.bg-chips{margin-top:8px;display:flex;gap:4px;flex-wrap:wrap;}
+.bg-tag{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--ghost);margin-bottom:5px;}
+.bg-title{font-family:"Songti SC","STSong",serif;font-size:17px;font-weight:700;color:var(--ink);margin-bottom:6px;line-height:1.5;text-wrap:balance;}
+.bg-body{font-size:14px;line-height:1.75;color:#402b21;}
+.bg-body p{margin-block:8px;text-wrap:pretty;}
+.bg-chips{margin-top:8px;display:flex;gap:5px;flex-wrap:wrap;}
 
 .watch-wrap{padding:0 32px;}
-.watch-table{width:100%;border-collapse:collapse;background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;overflow:hidden;font-size:12px;}
+.watch-table{width:100%;border-collapse:collapse;background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;overflow:hidden;font-size:14px;line-height:1.65;table-layout:fixed;}
 .watch-table thead tr{background:var(--mast);}
-.watch-table thead th{color:rgba(253,248,240,0.65);font-family:'DM Mono',monospace;font-size:10px;letter-spacing:0.08em;padding:9px 12px;text-align:left;font-weight:400;}
+.watch-table thead th{color:#fff;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;padding:10px;text-align:left;font-weight:500;}
+.watch-table th:first-child{width:18%;}
+.watch-table th:nth-child(2){width:20%;}
+.watch-table th:nth-child(3){width:30%;}
 .watch-table tbody tr{border-bottom:1px solid var(--border);}
 .watch-table tbody tr:last-child{border-bottom:none;}
-.watch-table tbody tr:hover{background:var(--paper-deep);}
-.watch-table td{padding:10px 12px;vertical-align:top;color:var(--ink-light);line-height:1.55;}
-.watch-table td:first-child{color:var(--ink);font-weight:500;font-size:12.5px;}
-.node-red{font-family:'DM Mono',monospace;font-size:10px;background:#fef2f2;color:var(--pill-hot);border:1px solid #fca5a5;padding:1px 6px;border-radius:2px;display:inline-block;}
-.node-amber{font-family:'DM Mono',monospace;font-size:10px;background:var(--accent-light);color:var(--accent-deep);border:1px solid #fcd34d;padding:1px 6px;border-radius:2px;display:inline-block;}
-.node-green{font-family:'DM Mono',monospace;font-size:10px;background:#f0fdf4;color:var(--pill-green);border:1px solid #86efac;padding:1px 6px;border-radius:2px;display:inline-block;}
+.watch-table td{padding:10px;vertical-align:top;color:#402b21;line-height:1.65;}
+.watch-table td:first-child{color:var(--ink);font-weight:600;font-size:14px;}
+.watch-table td:last-child{color:#713206;}
 
 .ticker-grid{padding:0 32px;display:grid;grid-template-columns:1fr 1fr;gap:12px;}
 .ticker-card{background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;display:flex;overflow:hidden;}
-.ticker-left{background:var(--mast);padding:14px;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:82px;}
-.ticker-name{font-family:'Noto Sans SC',sans-serif;font-size:13px;font-weight:700;color:#fdf8f0;text-align:center;line-height:1.3;margin-bottom:6px;}
-.ticker-count{font-family:'DM Mono',monospace;font-size:30px;font-weight:500;color:var(--accent);line-height:1;}
-.ticker-unit{font-family:'DM Mono',monospace;font-size:9px;color:rgba(253,248,240,0.40);margin-top:2px;}
-.ticker-right{padding:12px 13px;flex:1;}
-.ticker-logic{font-size:11.5px;color:var(--ink-light);line-height:1.58;margin-bottom:7px;}
-.ticker-source{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--ghost);}
+.ticker-left{background:var(--mast);padding:14px 10px;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:94px;}
+.ticker-name{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;font-weight:700;color:#fdf8f0;text-align:center;line-height:1.3;margin-bottom:4px;}
+.ticker-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#ffd98c;}
+.ticker-right{padding:12px 14px;flex:1;min-width:0;}
+.ticker-logic{font-size:14px;color:#402b21;line-height:1.7;margin-bottom:6px;}
+.ticker-source{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--ghost);}
 
-.gloss-wrap{padding:0 32px 32px;}
-.gloss-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
-.gc{background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;padding:12px 14px;}
-.gc-term{font-family:'DM Mono',monospace;font-size:12px;color:var(--accent-deep);font-weight:500;display:block;margin-bottom:5px;}
-.gc-def{font-size:11.5px;color:var(--ink-light);line-height:1.6;margin-bottom:6px;}
-.gc-why{font-size:11px;color:var(--ink-light);background:var(--paper-deep);border-radius:2px;padding:5px 8px;line-height:1.55;}
+.gloss-wrap{padding:0 32px 28px;}
+.gloss-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.gc{background:var(--paper-warm);border:1px solid var(--border);border-radius:4px;padding:14px 16px;}
+.gc-term{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;color:var(--accent-deep);font-weight:600;display:block;margin-bottom:6px;}
+.gc-def{font-size:14px;color:#402b21;line-height:1.7;margin-bottom:8px;}
+.gc-why{font-size:14px;color:#402b21;background:var(--paper-deep);border-radius:2px;padding:8px 10px;line-height:1.65;}
 .gc-why strong{color:var(--accent);}
 
-.footer{background:var(--mast);padding:14px 32px;display:flex;justify-content:space-between;align-items:center;}
-.footer-brand{font-family:'Noto Serif SC',serif;font-size:12px;color:rgba(253,248,240,0.45);}
-.footer-ts{font-family:'DM Mono',monospace;font-size:10px;color:rgba(253,248,240,0.30);letter-spacing:0.06em;}
-.sentiment-bar{background:var(--paper-warm);margin:12px 32px;border:1px solid var(--border);border-top:3px solid var(--accent);padding:18px 22px;border-radius:4px}.sentiment-bar .ctx-label{color:var(--accent)}.sentiment-bar .ctx-who{color:var(--accent-deep);min-width:88px}.sentiment-bar .ctx-text{color:var(--ink-light)}.sentiment-bar a,.hero-source a,.sig-source a,.context-bar a{color:inherit;text-decoration:underline;text-underline-offset:3px}.sentiment-bar .ctx-text em{color:#1e40af}.ctx-meta{display:block;color:var(--ghost);font-size:10px;margin-bottom:3px}.sig-body p{margin-bottom:10px}.bg-body p{margin-bottom:7px}@media(max-width:600px){.sentiment-bar{margin:10px 16px;padding:14px}.ctx-item{display:block}.ctx-who{display:block;margin-bottom:4px}.data-row{flex-wrap:wrap}.drow-4{min-width:50%;}.mast-title{font-size:23px}}
+.footer{background:var(--mast);padding:16px 32px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
+.footer-brand{font-family:"Songti SC","STSong",serif;font-size:12px;color:#f7e5ca;}
+.footer-ts{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:#f7e5ca;letter-spacing:0.06em;}
+.back{font-size:13px;color:#fff0c9;text-underline-offset:3px;}
 
-@media(max-width:600px){.sig-grid,.bg-grid,.ticker-grid,.gloss-grid{grid-template-columns:1fr}.sig-grid,.bg-grid,.ticker-grid{padding-left:16px;padding-right:16px}.gloss-wrap{padding:0 16px 24px}.watch-wrap{padding:0 16px;overflow-x:auto}.watch-table{min-width:640px}.section-hd{padding-left:16px;padding-right:16px}.hero-wrap{padding-left:16px;padding-right:16px}.hero-inner{padding:16px 16px 0}.footer{display:block}.footer-brand{margin-top:6px;font-size:10px}}
-.hero-body a,.bg-body a{color:var(--accent-deep);text-underline-offset:2px}
-.verdict-text a{color:inherit;text-underline-offset:2px}.sig-source a{color:var(--accent-deep);text-underline-offset:2px}.sig-body p+p{margin-top:9px}.alert-text a{color:inherit;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid #006d75;outline-offset:2px;}
+[id][tabindex]{scroll-margin-top:16px;}
+.section-title:target,.ctx-label:target{background:#ffedbf;color:#58280a;}
 
-/* Evidence stays in the paragraph. The index remains available to the block reader. */
-.hero-body a,.sig-body a,.ticker-source a,.bg-body a,.sentiment-bar a,
-.references a{color:#803506;text-underline-offset:.2em;text-decoration-thickness:1px}
-.hero-body a,.sig-body a{text-decoration-color:#b18156}
-.hero-body a:hover,.sig-body a:hover{text-decoration-color:currentColor}
-.references{border-top:1px solid var(--border);padding:6px 0 10px;color:#70380d;font-size:13px}
-.references summary{cursor:pointer;padding:4px 0}
-.references .hero-source,.references .sig-source,.ticker-source,.bg-body a{font-size:12px}
-.references .hero-source,.references .sig-source{margin:5px 0;line-height:1.9}
-.references a{display:inline-block}
-.ctx-text a{white-space:nowrap}
-
-/* Offline Chinese edition. Keep the original brown ink and paper. */
-:root{--ghost:#6f5b49;--paper-warm:#fffdf8;--paper-deep:#f1eade;--accent:#99430c}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;max-width:940px;
-     font-size:14px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
-.masthead{padding-block:22px;background:#392014}
-.mast-title,.section-title,.hero-title,.sig-title,.bg-title{font-family:"Songti SC","STSong",serif;text-wrap:balance}
-.mast-title{font-size:27px;line-height:1.42}
-.mast-vol,.mast-brand,.mast-subtitle,.footer-brand,.footer-ts{color:#f7e5ca;opacity:1;font-size:12px}
-.mast-vol{color:#ffd98c}
-.verdict-bar{background:#f6ead7;border-bottom:1px solid var(--border);padding-block:18px}
-.verdict-label,.ctx-label,.alert-label{letter-spacing:.05em;font-size:13px;font-weight:600}
-.verdict-label{color:#853404}
-.verdict-text{font:500 16px/1.75 "PingFang SC","Microsoft YaHei",sans-serif;color:#351a08}
-.alert-icon{display:none}
-.alert-bar{background:#edf2f6;border:0;border-bottom:1px solid #cedae3}
-.alert-label{color:#22476b}
-.alert-text{font:14px/1.7 "PingFang SC","Microsoft YaHei",sans-serif;color:#213b54}
-.alert-text em{color:#173f6c;background:#d6e6f4}
-.section-title{font-size:20px}
-.section-num,.pill,.chip,.bg-tag{font-size:12px;letter-spacing:.02em}
-.hero-title{font-size:22px;line-height:1.5}
-.sig-title,.bg-title{font-size:17px;line-height:1.5}
-.hero-body,.sig-body,.bg-body,.ctx-text,.ticker-logic,.gc-def,.gc-why{font-size:14px;line-height:1.75;color:#402b21}
-.hero-body{font-size:15px;padding-bottom:4px}
-.hero-body p,.sig-body p,.bg-body p{margin-block:10px}
-.sig-body{padding-bottom:0}
-.ctx-who,.ctx-meta{font-size:12px}
-.context-bar:not(.sentiment-bar){margin:0 32px 12px;background:var(--paper-deep);border:0;padding:14px 18px}
-.context-bar:not(.sentiment-bar) :is(.ctx-label,.ctx-who){color:var(--accent-deep)}
-.ticker-name,.gc-term{font-size:15px}
-.watch-table{font-size:14px;line-height:1.65;table-layout:fixed}
-.watch-table thead th{font-size:13px;color:#fff;letter-spacing:0}
-.watch-table th:first-child{width:18%}
-.watch-table th:nth-child(2){width:21%}
-.watch-table th:nth-child(3){width:29%}
-.watch-table td:first-child{font-size:14px;font-weight:600}
-.watch-table td,.watch-table thead th{padding:10px}
-.watch-table td:last-child{color:#713206}
-.watch-table td{line-height:1.65}
-a:focus-visible,summary:focus-visible{outline:3px solid #006d75;outline-offset:2px}
 @media(max-width:740px){
- .watch-wrap{overflow:visible;padding-inline:16px}
- .watch-table,.watch-table tbody,.watch-table tr{display:block;min-width:0}
- .watch-table{background:none;border:0;overflow:visible}
- .watch-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
- .watch-table tbody tr,.watch-table tbody tr:last-child{background:var(--paper-warm);border:1px solid var(--border);margin-bottom:10px}
- .watch-table td{display:grid;grid-template-columns:4.6em minmax(0,1fr);padding:4px 12px}
- .watch-table td:first-child{display:block;font-size:15px;background:var(--paper-deep);padding-block:7px;margin-bottom:4px}
- .watch-table td:last-child{padding-bottom:10px}
- .watch-table td+td::before{content:attr(data-label);content:attr(data-label) / "";font-size:13px;color:var(--ghost);line-height:1.8}
+  .watch-wrap{overflow:visible;padding-inline:16px;}
+  .watch-table,.watch-table tbody,.watch-table tr{display:block;min-width:0;}
+  .watch-table{background:none;border:0;overflow:visible;}
+  .watch-table thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap;}
+  .watch-table tbody tr,.watch-table tbody tr:last-child{background:var(--paper-warm);border:1px solid var(--border);margin-bottom:10px;}
+  .watch-table td{display:grid;grid-template-columns:4.8em minmax(0,1fr);padding:4px 12px;}
+  .watch-table td:first-child{display:block;font-size:15px;background:var(--paper-deep);padding-block:7px;margin-bottom:4px;}
+  .watch-table td:last-child{padding-bottom:10px;}
+  .watch-table td+td::before{content:attr(data-label);font-size:13px;color:var(--ghost);line-height:1.8;}
 }
 @media(max-width:600px){
- .masthead,.verdict-bar,.alert-bar{padding:14px 18px}
- .mast-title{font-size:22px}
- .verdict-text{font-size:15px;line-height:1.65}
- .hero-title{font-size:19px}
- .hero-body{font-size:14px}
- .context-bar:not(.sentiment-bar){margin-inline:16px;padding:12px}
- .footer{padding:15px 16px;display:flex;flex-wrap:wrap;gap:8px}
- .footer-brand{margin:0}
- .ticker-left{min-width:5.5em;padding:8px}
- .ticker-right{padding:10px;min-width:0}
- .ctx-text{line-height:1.65}
+  .masthead,.verdict-bar,.alert-bar{padding:14px 18px;}
+  .mast-title{font-size:21px;}
+  .mast-title .headline-tail{display:inline;}
+  .mast-title .headline-tail + .headline-tail{margin-left:0.25em;}
+  .verdict-text{font-size:15px;line-height:1.65;}
+  .jump{padding-inline:6px;font-size:13px;}
+  .section-hd,.hero-wrap,.sig-grid,.bg-grid,.ticker-grid{padding-inline:16px;}
+  .hero-inner{padding:16px 16px 6px;}
+  .hero-title{font-size:19px;}
+  .hero-body{font-size:14px;}
+  .data-row{grid-template-columns:repeat(2,1fr);}
+  .sig-grid,.bg-grid,.ticker-grid,.gloss-grid{grid-template-columns:1fr;}
+  .sentiment-bar{margin:10px 16px;padding:14px;}
+  .context-bar:not(.sentiment-bar){margin-inline:16px;padding:12px;}
+  .ctx-item{display:block;}
+  .ctx-who{display:block;margin-bottom:4px;}
+  .gloss-wrap{padding:0 16px 24px;}
+  .footer{padding:15px 16px;}
 }
-
-.jump{display:grid;grid-template-columns:repeat(7,1fr);padding-inline:20px;background:#fffdf8;
- border-block:1px solid var(--border);font:500 14px/1.4 "PingFang SC","Microsoft YaHei",sans-serif}
-.jump a{color:#663016;text-align:center;padding-block:12px;text-decoration:none}
-.jump a:hover,.jump a:focus-visible,.jump a:active{color:#3b1a06;background:#f6ead7;text-decoration:underline;text-underline-offset:4px}
-.jump a:focus-visible{outline-offset:-3px}
-[id][tabindex]{scroll-margin-top:16px}
-[id][tabindex]:focus-visible{outline:2px solid #006d75;outline-offset:3px}
-.section-title:target,.ctx-label:target{background:#ffedbf;color:#58280a}
-.back{font-size:13px;color:#fff0c9;text-underline-offset:3px}
-.ctx-label,.alert-label,.verdict-label{font-weight:600}
-.verdict-text{font-weight:400;text-wrap:pretty}
-.hero-body p,.sig-body p,.bg-body p{margin-block:8px;text-wrap:pretty}
-@media(max-width:600px){
- .jump{padding-inline:6px}
- .hero-body,.sig-body,.bg-body,.ctx-text,.ticker-logic,.gc-def,.gc-why{line-height:1.65}
- .masthead,.verdict-bar,.alert-bar{padding-block:12px}
- .hero-wrap,.sig-grid,.bg-grid,.watch-wrap,.ticker-grid,.gloss-wrap{padding-inline:12px}
- .hero-inner,.sig-inner,.bg-card{padding-inline:13px}
- .section-hd{padding-block:15px 9px}
- .sig-title,.bg-title{font-size:16px}
- .sentiment-bar,.context-bar:not(.sentiment-bar){margin-inline:12px}
-}
-@media(max-width:319px){.jump{grid-template-columns:repeat(4,1fr)}}
-
-.headline-tail{display:inline-block;max-width:100%}
 </style>
 </head>
 <body>
-<div class="masthead"><div class="mast-top"><span class="mast-brand">产业投研日报</span><span class="mast-vol">VOL.154</span></div><h1 class="mast-title"><span class="headline-tail">灵巧手与执行层部件进入批量询价，</span><span class="headline-tail">源杰科技再签 17.80 亿元光芯片大单</span></h1><div class="mast-subtitle">2026.12.15 · 星期二</div></div>
-<div class="verdict-bar"><h2 class="verdict-label">■ 今日判断</h2><div class="verdict-text">通用大模型切入机器人后，产业定价正沿“大脑商品化、执行层稀缺化”重新分配。优必选 12 月 15 日披露的真机测试显示，GPT-6 Astra 认知导航成功率达 92%，单独控制毫米级物理操作则骤降至约 10%，精细执行必须依靠端侧小脑与灵巧手硬件耦合。供应链端，北美头部人形机器人手部微电机、微型减速器、谐波柔轮与自动化绕线设备同步步入批量订单、询价及扩产期，恒帅股份两款手电机拿到批量订单，田中精机进入北美大客户 RFQ 询价阶段，铁流股份正按客户要求在年底前将柔轮周产由 1.5 万至 2 万件提至 2.5 万件。若 2027 年一季度末头部整机厂灵巧手方案再度大改，或周度拉货慢于当前排产指引，已按百万台远期放量定价的零部件板块将面临估值回撤。</div></div><nav aria-label="栏目导航" class="jump" id="contents" tabindex="-1"><a aria-label="今日主线" href="#lead">主线</a><a aria-label="市场声音" href="#voices">声音</a><a aria-label="今日信号" href="#signals">信号</a><a aria-label="背景扩散" href="#background">背景</a><a aria-label="跟踪变量" href="#track">跟踪</a><a aria-label="高频标的速览" href="#stocks">标的</a><a aria-label="新词速查" href="#terms">新词</a></nav>
-<div class="alert-bar"><div class="alert-icon">▤</div><div><h2 class="alert-label">■ 今日操盘策略</h2><div class="alert-text">上证指数拉升两天后已连续窄幅横盘 11 个交易日，方向暂未选择。市场流传“横久必跌”并无理论依据，横盘性质取决于此前趋势：上涨后的横盘多属整理，下跌后的横盘则偏向反弹中继。昨日冲高回落引发悲观情绪，今日探底回升后市场情绪仍偏谨慎。浪形上维持日线第 4 浪反弹判断，按时间测算当前处于 4 浪中期，推进速度偏慢。<em>通常要到浪形末期才能准确定义速度</em>，现阶段不必急于预判方向，耐心等待盘面走出明确变化。</div></div></div>
-<div class="section-hd"><span class="section-num">HERO</span><h2 class="section-title" id="lead" tabindex="-1">今日主线</h2><div class="section-rule"></div></div>
-<div class="hero-wrap"><div class="hero-card"><div class="hero-inner"><div class="hero-pill-row"><span class="pill pill-hot">具身智能 · 灵巧手与执行层</span></div><h3 class="hero-title"><span class="headline-tail">通用大模型毫米级操作短板凸显，</span><span class="headline-tail">灵巧手电机、柔轮与绕线设备集中步入批量验证</span></h3>
-<div class="hero-body"><p>12 月 15 日，优必选首席财务官兼董秘张钜在格隆汇峰会披露<a aria-label="真机测试数据（优必选 CFO 演讲报道）" href="https://www.bihainews.com/bhn-bulletin/bhqh/785145.html">真机测试数据</a>：GPT-6 Astra 在导航与认知理解（System 2）环节成功率达 92%，但单独接管真机执行毫米级物理操作（System 1 与 System 0）时，成功率骤降至约 10%，必须依靠端侧专用小脑模型与本体硬件深度耦合才能拉回 90% 以上。张钜同时给出成本口径，中国供应链整机物料成本约为非中国供应链的三分之一。随着通用模型压低“大脑”门槛，机械磨损最快的灵巧手及精密执行部件成为价值留存焦点：现阶段机器人本体寿命约 2 至 3 年，而灵巧手高负载寿命仍处在半年级别，单台整机全周期往往对应多套手部替换需求。</p><p>灵巧手微电机、微型减速器与绕线产线率先进入订单与询价窗口。新一代灵巧手自由度提升推动单机微电机用量升至 <em>44 个</em>，据券商产业链跟踪，恒帅股份两款手部微电机已通过验证并取得批量订单，同时公司配套北美无人出租车（Cybercab）的 ADAS 清洗系统单车价值量近 1000 元，形成双线增量。微型减速器环节，按双手 22 自由度配 30 个减速器、单价 300 元测算，单机价值量约 9000 元，飞亚达已向 Sharpa、星动纪元、灵心巧手及头部 Tier 1 批量供货。设备端，田中精机向空心杯与无框力矩电机自动化整线升级，单条产线对应年产 5 万至 6 万台机器人配套能力，11 月初已进入北美大客户 RFQ 询价阶段。</p><p>身体关节传动件与轻量化结构件同步扩产。按百万台人形机器人对应约 1400 万套谐波减速器测算，铁流股份通过斯菱股份间接配套北美链条柔轮，已获 8 个型号，当前周产 1.5 万至 2 万件，客户要求年底提至<em>周产 2.5 万件</em>，公司规划明年年中建成泰国 150 万套产能，其德国子公司 80% 设备采购自机床商 EMAG。兆丰股份首条交叉滚子轴承全自动产线已于 9 月落地并供应头部减速器客户，规划明年月产能 50 万套以上，同时在韩国建厂承接丝杠零部件订单。轻量化方向，永茂泰 9.98 亿元定增预案拟投向年产 35 万套智能机器人轻量化零部件产能，公司 2026 年上半年镁合金收入 1925.96 万元，9 月单月已破千万元，近期新获上海头部机器人企业结构件订单。</p><p>筹码与工艺设备端则给出了更直接的检验尺子。力传感器厂商安培龙将于 12 月 21 日迎来 <a aria-label="5154.76 万股首发原股东限售股（安培龙限售股解禁公告）" href="https://www.cfi.net.cn/p20261214000007.html">5154.76 万股首发原股东限售股</a>上市流通，占总股本约 40.3%，短期构成流动性考验；工艺端，高测股份行星滚柱丝杠磨床样机自 10 月起已在头部丝杠厂 24 小时连续试磨，加工效率为传统冷镦与旋风铣工艺的 2 至 3 倍；中重科技承接北美大客户手臂与腿部结构件自动装配首条产线已于 10 月发货，对应 10 万台产能。</p></div><details class="references"><summary>查阅来源清单</summary><div class="hero-source"><a href="https://www.bihainews.com/bhn-bulletin/bhqh/785145.html">优必选 CFO 演讲报道</a> ／ <a href="https://www.cfi.net.cn/p20261214000007.html">安培龙限售股解禁公告</a></div></details>
-<div class="chip-row"><span class="chip s">恒帅股份</span><span class="chip s">飞亚达</span><span class="chip s">田中精机</span><span class="chip s">铁流股份</span><span class="chip s">永茂泰</span><span class="chip s">安培龙</span></div></div></div></div>
-<div class="context-bar sentiment-bar"><h2 class="ctx-label" id="voices" tabindex="-1">■ 市场声音</h2>
-<div class="ctx-item"><div class="ctx-who">本土公众号</div><div class="ctx-text"><span class="ctx-meta">甲子光年 · 12 月 15 日专访</span>银河通用创始人兼 CTO 王鹤在访谈中指出，2027 年将成为具身智能的“洗牌年”，缺乏核心模型与真实场景数据的纯硬件厂商将面临生存压力；随着世界动作模型与软硬件协同迭代，行业有望在 2028 年迎来万台级自主部署的“ChatGPT 时刻”。 <a href="https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&amp;mid=2247561342&amp;idx=1&amp;sn=1fc2205303f3d8049ba6d8b649376769">查看专访</a></div></div>
-<div class="ctx-item"><div class="ctx-who">外资机构观点</div><div class="ctx-text"><span class="ctx-meta">高盛 · 12 月上旬调研 · 公众号转述</span>转述稿援引高盛人形机器人产业链专家会纪要，受访专家将 2027 年全球人形机器人出货预期看至 20 万台（高于高盛自身预测三分之一），并认为制约商业化的核心瓶颈已由本体制造转向嵌入力觉与触觉的多模态训练数据供给，3C 电子与消费电子供应链将是最早落地场景。 <a href="https://mp.weixin.qq.com/s?__biz=Mzg3ODgyNjczNQ==&amp;mid=2247511049&amp;idx=1&amp;sn=ee79cad80e1d06d87fa6c14e54227379">查看转述稿</a></div></div>
-<div class="ctx-item"><div class="ctx-who">海外媒体</div><div class="ctx-text"><span class="ctx-meta">BNN Bloomberg · 12 月 15 日报道</span>阿斯利康宣布以最高 112 亿美元收购美国罕见病药企 Rhythm Pharmaceuticals，交易包含每股 128 美元现金（股本价值约 101 亿美元）及 11 亿美元里程碑或有价值权，收购完成后 Rhythm 将并入阿斯利康旗下罕见病部门 Alexion，补强罕见遗传性肥胖与神经内分泌管线。 <a href="https://www.bnnbloomberg.ca/business/company-news/2026/12/15/astrazeneca-strikes-us11b-deal-for-obesity-drugmaker-rhythm/">原文</a></div></div>
+
+<div class="masthead">
+  <div class="mast-top">
+    <span class="mast-brand">怀新投研 · 产业投研日报</span>
+    <span class="mast-vol">VOL.155 · 2026.12.16</span>
+  </div>
+  <h1 class="mast-title">
+    <span class="headline-tail">特斯拉机器人传上修明年首季周产指引</span><span class="headline-tail">流式交互推高算力吞吐与机身散热</span>
+  </h1>
+  <div class="mast-subtitle">2026.12.16 · 周三 · T链排产爬坡 × 流式算力算账 × 字节大模型ARR破500亿</div>
 </div>
-<div class="section-hd"><span class="section-num">SIGNAL</span><h2 class="section-title" id="signals" tabindex="-1">今日信号</h2><div class="section-rule"></div></div>
+
+<div class="verdict-bar">
+  <h2 class="verdict-label">■ 今日判断</h2>
+  <div class="verdict-text">产业链渠道反馈特斯拉 T 链核心总成商收到 2027 年一季度周产目标上修至 <em>1 万台</em> 的指引（较 12 月渠道估算的 2000–2500 台/周放大 4–5 倍），同日马斯克公开认同 Optimus 将于 2027 年底前在奥斯汀专属超充站清洁 Cybercab。量产斜率陡峭化与流式大模型降延迟共振，把产业约束推向谐波减速器、灵巧手与机身散热三处硬制造环节。上述周产目标目前仅来自产业链渠道交流，尚未获特斯拉官方披露；若 2027 年一季度末实际交付仍停留在数千台/周区间，或核心 Tier 1 资本开支未见同步上调，本轮按“量产提速”重估的 T 链弹性将面临回撤。</div>
+</div>
+
+<nav class="jump" id="contents" aria-label="栏目直达">
+  <a href="#main-thread">主线</a>
+  <a href="#voices">声音</a>
+  <a href="#signals">信号</a>
+  <a href="#background">背景</a>
+  <a href="#watchlist">跟踪</a>
+  <a href="#tickers">标的</a>
+  <a href="#glossary">新词</a>
+</nav>
+
+<div class="alert-bar">
+  <div class="alert-icon">📋</div>
+  <div>
+    <h2 class="alert-label">■ 今日操盘策略</h2>
+    <div class="alert-text">上证指数已连续窄幅横盘 <em>12 个交易日</em>（12 月 16 日收报 <a href="https://m.21jingji.com/article/20261216/herald/e43a119781cd73993a89756e65a200d7.html" target="_blank" rel="noopener">3622.14 点、跌 0.15%</a>，两市成交约 1.40 万亿元），盘面未出方向之前，<em>操作保持不动</em>。按“空间除以时间”衡量，横向整理时间拉长令上行速率持续走缓，背后是大周期下行压力与小周期上升力量相互抵消，<em>速率偏慢更倾向于反弹结构</em>而非趋势反转；维持日线第四段反弹的既有评估。</div>
+  </div>
+</div>
+
+<div class="section-hd">
+  <span class="section-num">01</span>
+  <h2 class="section-title" id="main-thread" tabindex="-1">今日主线 · 机器人量产爬坡与机身散热约束</h2>
+  <div class="section-rule"></div>
+</div>
+
+<div class="hero-wrap">
+  <article class="hero-card">
+    <div class="hero-inner">
+      <div class="hero-pill-row">
+        <span class="pill pill-hot">T链排产催化</span>
+        <span class="pill pill-new">超充站运维场景</span>
+        <span class="pill pill-data">机身散热新变量</span>
+      </div>
+      <h3 class="hero-title">Optimus 传上修 2027Q1 周产指引至 1 万台，清洁 Cybercab 与机身散热把瓶颈推向硬制造</h3>
+      <div class="data-row">
+        <div class="drow-4"><span class="di-n">1 万台/周</span><span class="di-l">渠道传 2027Q1 周产目标</span></div>
+        <div class="drow-4"><span class="di-n">120 车位</span><span class="di-l">奥斯汀两座专属超充站</span></div>
+        <div class="drow-4"><span class="di-n">28%</span><span class="di-l">双臂魔方实测降温耗时比</span></div>
+        <div class="drow-4"><span class="di-n">1400 万个</span><span class="di-l">百万台对应谐波需求测算</span></div>
+      </div>
+      <div class="hero-body">
+        <p><strong>排产预期与落地场景同日强化，但需区分渠道传闻与公开事实。</strong>12 月 16 日午盘 A 股机器人板块走强，多家卖方纪要引述产业链渠道称，特斯拉核心 Tier 1 供应商陆续收到上修后的 2027 年一季度交付指引，目标达到周产 <em>1 万台</em>（此前渠道预期 3000–5000 台/周）。参照德银 12 月 4 日研报口径，Optimus 渠道出货节奏刚从 11 月约 1500 台/周升至 12 月约 2000–2500 台/周，单季四至五倍的斜率意味着上游备料与设备爬坡必须提前一季启动。同日落地的公开催化来自场景侧：特斯拉投资者 Dave Lee 在 X 平台预测 2027 年底前 Optimus 将在专属超充站清洁 Cybercab，<a href="https://eletric-vehicles.com/tesla/musk-backs-forecast-of-optimus-robots-cleaning-tesla-cybercabs-next-year/" target="_blank" rel="noopener" aria-label="获马斯克公开回复认同（Electric-Vehicles 报道）">获马斯克公开回复认同</a>。特斯拉已在得州奥斯汀启用两座封闭式 Robotaxi 专用超充站、合计 120 个充电车位；统一车型与封闭停放环境大幅降低泛化难度，使车队清洁和充电枪插拔成为工厂之外首个可量化的高频自有场景。</p>
+
+        <p><strong>百万台量产卡点指向精密加工设备与减速器产能。</strong>马斯克近期在社交平台赞同“100 万台人形机器人需约 1400 万个谐波减速器、相当于全球现有总产量 6 倍”的行业测算。设备端已有硬动作落袋：德国联邦卡特尔局登记文件显示，特斯拉于 11 月 23 日提交<a href="https://industryfocus.eu/tesla-files-to-buy-assets-of-german-machine-tool-maker-emag-eyeing-humanoid-parts/" target="_blank" rel="noopener" aria-label="收购德国精密机床商埃马克（EMAG）部分资产的申报（IndustryFocus 报道）">收购德国精密机床商埃马克（EMAG）部分资产的申报</a>（案号 B5-132/26），涉足高精密齿轮车磨与激光加工产线。在整机尚未全面放量前直接向上游收拢母机资产，表明现有外协供应链在精密齿轮一致性与扩产节奏上仍满足不了特斯拉的量产节拍。</p>
+
+        <p><strong>流式大模型压缩思考延时，机身散热从选配升格为节拍瓶颈。</strong>OpenAI 12 月 14 日推出的 Skydive 将交互由“截图—推理”改为连续视频流，单位时间动作指令密度陡增，顺带挤掉了过去“模型思考、电机待机”的自然散热空窗。一线开发者用 GPT-6.3 Astra 指挥双臂机械臂还原魔方，总耗时 25 小时，其中 13 小时用于模型推理，<em>7 小时被迫停机等电机降温</em>（占总时长 28%）。物理层面，整机约 90% 输入能量最终化为热量，膝关节跑步工况热损耗约 120W；铜绕组升至 120℃ 时电阻较 25℃ 高 37%，形成发热正反馈，钕铁硼磁体超 80℃ 即不可逆退磁。叠加灵巧手关节腔间隙常不足 2mm、无法塞入 5mm 传统离心风扇，散热设计正按部位拆分为“手掌/腕部微型液冷 + 指尖/关节腔压电微射流与液泵 + 热管/均热板导热”的组合架构，且 AI5 芯片计划 2027Q2 量产后本体算力热源将进一步叠加。</p>
+
+        <p><strong>国内产业链按环节与兑现阶段分化。</strong>总成 Tier 1 集中在拓普集团（601689）、三花智控（002050）与新泉股份（603179）；精密传动中，双环传动（002472）依托车用精密齿轮量产能力对接多家头部本体，卖方预计 2027 年具身减速器收入超 5 亿元，恒立液压（601100）、斯菱智驱（301550）、五洲新春（603667）、北特科技（603009）、宁波东力（002164）与浙江荣泰（603119）分卡丝杠与谐波；灵巧手结构件与微电机覆盖福赛科技（301529）、科森科技（603626）、恒帅股份（300969）及德尔股份（300473）。散热新赛道中，同星科技（301252）凭精密机加工与 AIDC 液冷同源工艺推进机器人散热模组送样定点，征和工业（003033）以 4.6 亿元控股苏州酷尔芯 51.11% 补齐水冷板与分水器，奥迪威（832491）的压电微射流与 13×13×2.4mm Chip Fan 适配狭小关节腔，苏州天脉（301626）复用消费电子均热板与微风扇工艺。</p>
+      </div>
+      <div class="chip-row">
+        <span class="chip p">恒立液压</span>
+        <span class="chip p">双环传动</span>
+        <span class="chip p">同星科技</span>
+        <span class="chip">拓普集团</span>
+        <span class="chip">三花智控</span>
+        <span class="chip">斯菱智驱</span>
+        <span class="chip">征和工业</span>
+        <span class="chip">奥迪威</span>
+      </div>
+      <details class="references">
+        <summary>查阅来源清单</summary>
+        <div class="hero-source">
+          <a href="https://eletric-vehicles.com/tesla/musk-backs-forecast-of-optimus-robots-cleaning-tesla-cybercabs-next-year/" target="_blank" rel="noopener">Electric-Vehicles：Musk backs forecast of Optimus robots cleaning Tesla Cybercabs（2026-12-16）</a> ·
+          <a href="https://industryfocus.eu/tesla-files-to-buy-assets-of-german-machine-tool-maker-emag-eyeing-humanoid-parts/" target="_blank" rel="noopener">IndustryFocus：Tesla files to buy assets of EMAG（Bundeskartellamt B5-132/26）</a> ·
+          产业链卖方纪要（国金机械/具身、中泰电新、西南智能制造 2026-12-16）
+        </div>
+      </details>
+    </div>
+  </article>
+</div>
+
+<div class="context-bar sentiment-bar" aria-label="市场声音">
+  <h2 class="ctx-label" id="voices" tabindex="-1">■ 市场声音 · 产业一线 × 外资机构 × 海外媒体</h2>
+  <div class="ctx-item">
+    <div class="ctx-who">本土产业一线</div>
+    <div class="ctx-text">
+      <span class="ctx-meta">凤凰网转述智元访谈 &amp; 36氪·甲子引力圆桌（2026 年 12 月上中旬）</span>
+      智元机器人联合创始人彭志辉在公开访谈中直言，头部本体厂已具备年产数万台的工程与制造能力，行业核心矛盾正转向“客户是否愿为有效工时买单”（<a href="https://feng.ifeng.com/c/8xwTYptahHI" target="_blank" rel="noopener">查看转述稿</a>）。36氪刊载的甲子引力一线实践者圆桌亦指出，通用大模型在 System 2 任务规划上具备跨任务泛化优势，但 30Hz 以上高频力控、柔性物体操作与端侧功耗仍是云端纯视觉模型难以平推的硬门槛（<a href="https://www.36kr.com/p/4111806134355719" target="_blank" rel="noopener">查看原文</a>）。
+    </div>
+  </div>
+  <div class="ctx-item">
+    <div class="ctx-who">外资机构观点</div>
+    <div class="ctx-text">
+      <span class="ctx-meta">美国银行 12 月全球基金经理调查 · Euronext / Seeking Alpha（2026-12-15 转述）</span>
+      美银于 12 月 4–10 日调研 161 位管理 4640 亿美元资产的基金经理：59% 预期经济软着陆，平均现金仓位降至 <em>3.5%</em>（触发美银逆向卖出警戒线）。分歧高度集中在 AI 资本开支，35% 将“AI 泡沫”列为头号尾部风险，34% 担忧云厂商信用事件，<em>56% 预计头部超大规模云厂商未来六个月将削减资本开支</em>，仅 14% 希望企业扩大资本支出（2020 年 4 月以来最低）（<a href="https://live.euronext.com/en/financial-news/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows" target="_blank" rel="noopener">查看 Euronext 报道</a> · <a href="https://tw.tradingview.com/news/seekingalpha:aaabd9084094b:0-not-enough-bears-for-this-correction-to-be-over-bofa-fund-manager-survey/" target="_blank" rel="noopener">查看转述稿</a>）。
+    </div>
+  </div>
+  <div class="ctx-item">
+    <div class="ctx-who">海外媒体</div>
+    <div class="ctx-text">
+      <span class="ctx-meta">Investing.com 转发路透社专题（2026-12-15）</span>
+      路透社针对 OpenAI 推出实时控屏工具 Skydive 刊发专题，引述安全研究人员指出，代理持续读取桌面并直接调用本地应用显著扩大了间接提示词注入风险（文档或邮件中的隐蔽指令可能诱发删档或外发敏感信息）。OpenAI 虽部署同步行为探针并在高危操作前强制人工确认，但多终端自动化交互正倒逼科技与支付平台重构行为风控和设备身份认证体系（<a href="https://www.investing.com/news/stock-market-news/explainerwhat-is-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer-5088532" target="_blank" rel="noopener">查看报道</a>）。
+    </div>
+  </div>
+</div>
+
+<div class="section-hd">
+  <span class="section-num">02</span>
+  <h2 class="section-title" id="signals" tabindex="-1">今日信号 · 算力算账、字节商业化与国产卡点</h2>
+  <div class="section-rule"></div>
+</div>
+
 <div class="sig-grid">
-<div class="sig-card hot"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-hot">光通信 · 大单落地</span></div><h3 class="sig-title">源杰科技再签 17.80 亿元大功率激光器芯片大单，两月连获超 35 亿元订单</h3><div class="sig-body"><p>12 月 15 日晚间，源杰科技公告收到 A 客户约 <a aria-label="17.80 亿元大功率激光器芯片（证券时报 12 月 15 日公告报道）" href="https://www.stcn.com/article/detail/4382086.html">17.80 亿元大功率激光器芯片</a>（不含税）采购订单，单笔金额已超过公司 2026 年前三季度 16.09 亿元的总营收，接近 2025 年全年营收 6.01 亿元的 3 倍。<a aria-label="11 月 13 日（财联社 11 月 13 日 B 客户订单报道）" href="https://www.cls.cn/detail/2175846">11 月 13 日</a>，公司刚披露收到 B 客户 17.44 亿元同类产品订单，两笔大单合计 <em>35.24 亿元</em>。</p><p>订单对应的连续波（CW）大功率光源是 800G、1.6T 硅光模块及共封装光学（CPO）的核心上游芯片。客户提前以大额框架订单锁定远期供给，把公司订单能见度拉长至 2028 年。源杰科技在<a aria-label="公告中提示（财联社 12 月 15 日电报）" href="https://www.cls.cn/detail/2562698">公告中提示</a>，实际收入确认节奏受自身产能爬坡速度约束，且履行期存在产品型号调整或变更风险。</p></div><details class="references"><summary>查阅来源清单</summary><div class="sig-source"><a href="https://www.stcn.com/article/detail/4382086.html">证券时报 12 月 15 日公告报道</a> ／ <a href="https://www.cls.cn/detail/2562698">财联社 12 月 15 日电报</a> ／ <a href="https://www.cls.cn/detail/2175846">财联社 11 月 13 日 B 客户订单报道</a></div></details></div><div class="sig-chips"><span class="chip s">源杰科技</span></div></div>
-<div class="sig-card orange"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-data">固态电池 · 环评落地</span></div><h3 class="sig-title">宁德时代 250MWh 新型电池中试线环评公示，明确引入温等静压工艺</h3><div class="sig-body"><p>宁德市生态环境局 12 月 9 日公示<a aria-label="宁德时代新型动力电池生产项目（宁德市生态环境局环评公示）" href="https://sthjj.ningde.gov.cn/zwgk/wsgs/202612/t20261209_2515751.htm">宁德时代新型动力电池生产项目</a>环评拟审批意见：项目位于福建宁德东侨经开区，利用已有厂房投资 2.61 亿元，购置新型电池智能制造装备，形成年产约 <em>250MWh 研发能力</em>，官方明确不新增商业化量产产能。环评文本在大气治理章节单列“后工序温等静压废气”处理措施，直接指向硫化物全固态电池干粉致密化工艺。</p><p>与此同时，《固态锂离子电池和电池组安全技术规范》国标编制已启动，宁德时代、比亚迪与国轩高科共同参与统一测试标尺。<a aria-label="产业链跟踪（财联社 12 月 15 日报道）" href="https://m.cls.cn/detail/2562585">产业链跟踪</a>指向 2026 年底至 2027 年初为头部电池厂与整车厂中试线设备招标窗口，温等静压（科新机电、华自科技）、干法电极（尚水智能、纳科诺尔、软控股份）、硫化锂（厦钨新能、上海洗霸）与 PACK 加压（先惠技术）成为核心增量环节。</p></div><details class="references"><summary>查阅来源清单</summary><div class="sig-source"><a href="https://sthjj.ningde.gov.cn/zwgk/wsgs/202612/t20261209_2515751.htm">宁德市生态环境局环评公示</a> ／ <a href="https://m.cls.cn/detail/2562585">财联社 12 月 15 日报道</a></div></details></div><div class="sig-chips"><span class="chip s">宁德时代</span><span class="chip s">厦钨新能</span><span class="chip s">科新机电</span><span class="chip s">先惠技术</span></div></div>
-<div class="sig-card green"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-new">消费机器人 · 格局拐点</span></div><h3 class="sig-title">追觅被曝拖欠飞书合作款且线上份额跌至 5.4%，扫地机龙头费用率已现下行</h3><div class="sig-body"><p>12 月 15 日第一财经<a aria-label="独家报道（第一财经 12 月 15 日独家报道）" href="https://m.yicai.com/news/103483128.html">独家报道</a>并获飞书内部人士证实，追觅因多次催款未付被停用飞书账号，按数千人规模估算单家 <a aria-label="SaaS 坏账超百万元（第一财经坏账测算跟进）" href="https://m.yicai.com/news/103483420.html">SaaS 坏账超百万元</a>。自 8 月宣布战略收缩以来，追觅北京核心商圈直营店撤场、旗下多家主体新增股权冻结，奥维云网数据显示，2026 年第 45 至 48 周追觅国内线上扫地机销额同比降 41.4%，份额从 3 月的 15.9% 骤降至 <em>5.4%</em>，第 48 周线下扫地机与洗地机同比分别降 51.4% 与 56.6%。</p><p>激进对手收缩正在直接改善头部报表。同期科沃斯国内线上扫地机份额升至 35.7%（同比增 8 个百分点）、线下稳居 55.7%，2026 年三季度销售费用率同比大降 6.6 个百分点至 24.6%；石头科技前三季度营收 157 亿元（增 30%）、净利润 14.7 亿元（增 41%），销售费用率降 4.41 个百分点至 21.95%，11 月欧美 App 下载量增速超 50%。割草机进入 12 月至次年 1 月欧美冬春备货窗口，九号公司旗下未岚大陆正借竞对断档扩大海外出货。</p></div><details class="references"><summary>查阅来源清单</summary><div class="sig-source"><a href="https://m.yicai.com/news/103483128.html">第一财经 12 月 15 日独家报道</a> ／ <a href="https://m.yicai.com/news/103483420.html">第一财经坏账测算跟进</a></div></details></div><div class="sig-chips"><span class="chip s">科沃斯</span><span class="chip s">石头科技</span><span class="chip s">九号公司</span></div></div>
-<div class="sig-card purple"><div class="sig-inner"><div class="hero-pill-row"><span class="pill pill-spread">AI 应用 · 桌面交互</span></div><h3 class="sig-title">OpenAI 发布 Skydive 实时控屏，OSWorld 耗时压至 2 分钟但准确率未升</h3><div class="sig-body"><p>美东 12 月 14 日，OpenAI 在 macOS 版 ChatGPT 桌面应用中上线实时电脑操控功能 <a aria-label="Skydive（OpenAI Skydive 官方发布页）" href="https://openai.com/index/meet-skydive/">Skydive</a>，面向除欧洲经济区、英国与瑞士外的 Pro 及全球 Business Premium 用户开放。该功能基于轻量模型 GPT-6.1 Terra，用连续桌面视频流与语音流替代传统的“截图、回传、点击”回合制轮询，<a aria-label="官方披露（OpenAI 社区说明）" href="https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315">官方披露</a>默认档与极速档响应分别提速 17 倍与 26 倍，OSWorld 2.1 多步任务耗时从 11 分钟压至约 <em>2 分钟</em>。</p><p>按 ChatGPT Pro 100、200、500 美元三档对应的每周 5、10、25 小时限额折算，其隐含单价约 4.60 美元/小时，已低于欧美基础文职人力时薪。但底层模型并未更换，OpenAI 确认其 OSWorld 2.1 离线集满推理端到端准确率仍为 74.2%，与旧版持平，横向低于 Claude Fable 5.2（89.3%）与 Sonnet 5.5（83.9%）。响应速度越过“实时副驾”门槛后，企业级采购、ERP 与财务流程自动化的大规模接管仍卡在端到端准确率。</p></div><details class="references"><summary>查阅来源清单</summary><div class="sig-source"><a href="https://openai.com/index/meet-skydive/">OpenAI Skydive 官方发布页</a> ／ <a href="https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315">OpenAI 社区说明</a></div></details></div></div>
+  <article class="sig-card hot">
+    <div class="sig-inner">
+      <div class="hero-pill-row">
+        <span class="pill pill-hot">算力吞吐算账</span>
+        <span class="pill pill-data">CapEx 上修</span>
+      </div>
+      <h3 class="sig-title">Skydive 推流拉爆单小时算力消耗，谷歌上修 CapEx 带动光通信与测试设备反弹</h3>
+      <div class="sig-body">
+        <p>Skydive 底层采用 GPT-6.1 Terra（标准价约 1 美元/百万 token，仅为 Opus 5.5 四分之一），但将桌面交互改为实时视频流后，高 prefill 占比、每帧无缓存命中叠加后台多并发分身，把算力消耗推至新量级。按卖方拆解，Default 档每分钟消耗约 <em>200 万输入 token</em>（为顶级编程智能体的 8–15 倍），Pro 200 美元套餐仅够用 10 小时，Pro 100 约 5 小时（单分身每小时约 39 美元，官方额度反推平均并发约 3 个分身）。</p>
+        <p>云端资本开支同步加码：Alphabet 将 2026 年资本开支指引由 1800–1900 亿美元上修至 <em>1950–2050 亿美元</em>，推进训练/推理分架构的 TPU 8t/8i，并<a href="https://www.blackstone.com/news/press/blackstone-announces-joint-venture-with-google-to-create-new-tpu-cloud/" target="_blank" rel="noopener" aria-label="联合黑石共建独立 TPU 云（Blackstone 官方公告）">联合黑石共建独立 TPU 云</a>（黑石初期股权承诺 50 亿美元）。海外光通信链日内大幅反弹，叠加源杰科技（688498）17.80 亿元 CW 光源大单外溢，光芯片测试设备（华盛昌 002980 采样示波器 Q4 出货、联讯仪器）同步受资金关注。</p>
+      </div>
+      <details class="references">
+        <summary>查阅来源清单</summary>
+        <div class="sig-source">
+          <a href="https://www.blackstone.com/news/press/blackstone-announces-joint-venture-with-google-to-create-new-tpu-cloud/" target="_blank" rel="noopener">Blackstone 官方新闻稿：Google TPU 云合资项目</a> ·
+          天风海外科技 / 国金通信纪要（2026-12-16）
+        </div>
+      </details>
+    </div>
+    <div class="sig-chips">
+      <span class="chip p">中际旭创</span>
+      <span class="chip">新易盛</span>
+      <span class="chip">源杰科技</span>
+      <span class="chip">华盛昌</span>
+    </div>
+  </article>
+
+  <article class="sig-card orange">
+    <div class="sig-inner">
+      <div class="hero-pill-row">
+        <span class="pill pill-new">FORCE 大会</span>
+        <span class="pill pill-data">ARR 500 亿</span>
+      </div>
+      <h3 class="sig-title">火山引擎发布 Seed-World 1.0 Preview 与 Seedance 2.6，字节大模型 ARR 破 500 亿元</h3>
+      <div class="sig-body">
+        <p>12 月 16 日上海火山引擎冬季 FORCE 原动力大会披露硬商业化数据：截至 11 月底字节跳动大模型业务 ARR 突破 <em>500 亿元人民币</em>，<a href="https://www.stheadline.com/zh-hans/realtime-finance/3648631/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%9A%E5%8A%A1ARR%E7%AA%81%E7%A0%B4500%E4%BA%BF-%E8%B1%86%E5%8C%85%E6%97%A5%E5%9D%87Token%E8%B0%83%E7%94%A8%E9%87%8F%E6%8C%89%E5%B9%B4%E5%A2%9E6%E5%80%8D" target="_blank" rel="noopener" aria-label="豆包日均 Token 调用量达 400 万亿（星岛头条报道）">豆包日均 Token 调用量达 400 万亿</a>（同比增 6 倍），火山引擎国内 MaaS 营收份额占 45.1%；豆包办公日活超 1200 万，与飞书合计企业端 ARR 逾 65 亿元。</p>
+        <p>模型矩阵同步扩充：<a href="https://36kr.com/newsflashes/4114398975264264" target="_blank" rel="noopener" aria-label="发布 Seedance 2.6 与 Seed3D 3.0（36氪快讯）">发布 Seedance 2.6</a>（旗舰版支持原生 4K，预告 Seedance 3.0 将于 2027 年初推出）、首个交互式世界模型 Seed-World 1.0 Preview（720P/24fps 音画同步，现处定向邀约预览）及 Seed3D 3.0。梁汝波明确指出视频生成不依赖 HBM、复用搜推芯片可将单卡成本大幅拉低，且因“一次生成、多次消费”目前仅占字节总推理 Token 的 1.4%。大会同期上线火山方舟 IP 版权中心（李连杰首批入驻），带动 AI+IP 资产重估。</p>
+      </div>
+      <details class="references">
+        <summary>查阅来源清单</summary>
+        <div class="sig-source">
+          <a href="https://www.stheadline.com/zh-hans/realtime-finance/3648631/%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B8%9A%E5%8A%A1ARR%E7%AA%81%E7%A0%B4500%E4%BA%BF-%E8%B1%86%E5%8C%85%E6%97%A5%E5%9D%87Token%E8%B0%83%E7%94%A8%E9%87%8F%E6%8C%89%E5%B9%B4%E5%A2%9E6%E5%80%8D" target="_blank" rel="noopener">星岛头条：字节大模型 ARR 破 500 亿（2026-12-16）</a> ·
+          <a href="https://36kr.com/newsflashes/4114398975264264" target="_blank" rel="noopener">36氪：火山引擎冬季 FORCE 大会发布纪要（2026-12-16）</a>
+        </div>
+      </details>
+    </div>
+    <div class="sig-chips">
+      <span class="chip p">上海电影</span>
+      <span class="chip">芒果超媒</span>
+      <span class="chip">华策影视</span>
+      <span class="chip">奥飞娱乐</span>
+    </div>
+  </article>
+
+  <article class="sig-card purple">
+    <div class="sig-inner">
+      <div class="hero-pill-row">
+        <span class="pill pill-spread">出口管制变量</span>
+        <span class="pill pill-data">国产替代</span>
+      </div>
+      <h3 class="sig-title">美 MATCH 法案把射频电源与匹配器纳入视野，真空电容器与晶圆载具切入国产窗口</h3>
+      <div class="sig-body">
+        <p>美国国会跨党派推进的<a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-cosponsors-bipartisan-bill-to-tighten-controls-on-high-tech-chipmaking-equipment" target="_blank" rel="noopener" aria-label="MATCH 法案（美国众议院新闻稿）">MATCH法案</a>拟通过 150 天外交对齐窗口推动盟友统一半导体设备出口管制。<a href="https://www.tradingview.com/news/seekingalpha:be0f1f0ab094b:0-asml-asm-be-semiconductor-may-be-impacted-by-match-act-restrictions-bofa/" target="_blank" rel="noopener" aria-label="外资卖方对条款范围的梳理（Seeking Alpha 报道）">外资卖方对条款范围的梳理</a>显示，受限清单已从光刻整机外延至等离子体刻蚀/沉积用射频电源、阻抗匹配器及存量设备维修备件。</p>
+        <p>匹配器中决定耐压与载流稳定性的真空电容器长期由瑞士 Comet 与日本明电舍垄断，国内设备厂（北方华创 002371、中微公司 688012）及国产射频电源厂（英杰电气 300820）正加速本土器件验证，国力电子（688103）卡位国产真空电容器。存储扩产同步打开高端耗材替代：12 英寸晶圆载具（FOUP/FOSB，2026 年国内市场约 32 亿元）此前 80%–90% 由美国英特格与日本信越供应，昌红科技（300151）2024 年底通过验证，2026 年已在存储大客户拿下超半数份额订单。</p>
+      </div>
+      <details class="references">
+        <summary>查阅来源清单</summary>
+        <div class="sig-source">
+          <a href="https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-cosponsors-bipartisan-bill-to-tighten-controls-on-high-tech-chipmaking-equipment" target="_blank" rel="noopener">美国众议院对华特别委员会：MATCH 法案新闻稿</a> ·
+          <a href="https://www.tradingview.com/news/seekingalpha:be0f1f0ab094b:0-asml-asm-be-semiconductor-may-be-impacted-by-match-act-restrictions-bofa/" target="_blank" rel="noopener">Seeking Alpha：BofA 评估 MATCH 法案子系统影响</a>
+        </div>
+      </details>
+    </div>
+    <div class="sig-chips">
+      <span class="chip p">国力电子</span>
+      <span class="chip p">昌红科技</span>
+      <span class="chip">北方华创</span>
+      <span class="chip">英杰电气</span>
+    </div>
+  </article>
+
+  <article class="sig-card green">
+    <div class="sig-inner">
+      <div class="hero-pill-row">
+        <span class="pill pill-data">并购口径核对</span>
+        <span class="pill pill-new">陶瓷基板</span>
+      </div>
+      <h3 class="sig-title">上海艾录 3.57 亿元控股博志金钻切入 Micro TEC 陶瓷基板，公告承诺与卖方测算差逾一倍</h3>
+      <div class="sig-body">
+        <p>上海艾录（301062）于 12 月 4 日公告，拟以现金合计 <a href="https://finance.ifeng.com/c/8yaXv8PWlzi" target="_blank" rel="noopener" aria-label="3.57 亿元收购博志金钻 51% 股权（凤凰财经报道）">3.57 亿元收购博志金钻 51% 股权</a>（7000 万元增资取 10% 加 2.87 亿元受让 41%），交易完成后预计产生约 <em>2.86 亿元商誉</em>。博志金钻核心产品为 Micro TEC、光模块与传感器用陶瓷封装基板：渠道纪要称其在国内龙头 TEC 客户份额超 80%，一家美系客户已于 7 月起小批量供货其 2027 年 CPO 项目，另已获北美头部光模块厂千万级订单。</p>
+        <p>两套盈利口径落差鲜明：卖方纪要按客户放量乐观推算博志金钻 2027 年营收 5–6 亿元、净利 1 亿元（按 51% 持股并表 5000 万元）；而<a href="https://hk.investing.com/news/stock-market-news/article-1791403" target="_blank" rel="noopener" aria-label="正式对外投资公告载明的业绩承诺（Investing 报道）">正式对外投资公告载明的业绩承诺</a>为 2027–2029 年净利润分别不低于 <em>4000 万、6000 万、8000 万元</em>（三年累计不低于 1.8 亿元）。跨界收购兑现节奏须以公告承诺作底线，并计入高额商誉减值敞口。</p>
+      </div>
+      <details class="references">
+        <summary>查阅来源清单</summary>
+        <div class="sig-source">
+          <a href="https://finance.ifeng.com/c/8yaXv8PWlzi" target="_blank" rel="noopener">凤凰财经：上海艾录 3.57 亿元跨界收购博志金钻 51% 股权（2026-12-04 公告）</a> ·
+          <a href="https://hk.investing.com/news/stock-market-news/article-1791403" target="_blank" rel="noopener">Investing：上海艾录收购公告业绩承诺与商誉披露</a>
+        </div>
+      </details>
+    </div>
+    <div class="sig-chips">
+      <span class="chip p">上海艾录</span>
+    </div>
+  </article>
 </div>
-<div class="section-hd"><span class="section-num">BRIEFING</span><h2 class="section-title" id="background" tabindex="-1">背景扩散</h2><div class="section-rule"></div></div>
+
+<div class="section-hd">
+  <span class="section-num">03</span>
+  <h2 class="section-title" id="background" tabindex="-1">背景扩散 · 技术路线博弈、固态订单与宏观数据</h2>
+  <div class="section-rule"></div>
+</div>
+
 <div class="bg-grid">
-<div class="bg-card accent-l"><div class="bg-tag">电子材料 · 并购</div><h3 class="bg-title">威派格拟 4.34 亿元控股福建臻璟，切入高端氮化铝导热粉体</h3><div class="bg-body"><p>威派格 12 月披露拟以现金 4.34 亿元收购福建臻璟 64.29% 股权（整体估值 6.75 亿元），标的主营氮化铝与氮化硅导热粉体及陶瓷基板，承诺 2027 至 2029 年累计净利润不低于 1.35 亿元。臻璟现有原粉产能 400 吨/年，计划 2027 年二季度末扩至 800 吨，产品向汉高批量供货，而汉高 11 月底刚发布覆盖人形机器人大脑、关节与灵巧手的热管理方案。</p><p><a href="https://feng.ifeng.com/c/8yh1xIJOKxn">凤凰网并购梳理</a> ／ <a href="https://mp.weixin.qq.com/s?__biz=MzIyODgzNzQ4Mw==&amp;mid=2247573247&amp;idx=1&amp;sn=3db1d9c2ba17f910cfa9996b97c07e3f">汉高机器人热管理方案</a></p></div><div class="bg-chips"><span class="chip s">威派格</span></div></div>
-<div class="bg-card blue-l"><div class="bg-tag">半导体测试 · 扩张</div><h3 class="bg-title">联讯仪器出资 1340 万元设控股子公司，切入算力芯片测试设备</h3><div class="bg-body"><p>联讯仪器 12 月 15 日公告，拟以自有资金出资 1340 万元与关联方等共同设立上海联微帧芯科技（注册资本 2000 万元、公司持股 67%），切入计算芯片测试设备研发制造。公司在光通信测试端三季度起 1.6T 占比已超 800G，并通过合肥联讯仪器布局存储芯片测试，试图横跨光通信与半导体测试赛道。</p><p><a href="https://www.cfi.net.cn/p20261215002216.html">中财网 12 月 15 日公告原文</a></p></div><div class="bg-chips"><span class="chip s">联讯仪器</span></div></div>
-<div class="bg-card green-l"><div class="bg-tag">光通信 · 回购注销</div><h3 class="bg-title">天孚通信 1.5 亿元回购实施完毕，119.50 万股将全部注销</h3><div class="bg-body"><p>天孚通信 12 月 15 日公告，11 月 12 日至 12 月 14 日累计回购 119.50 万股（占总股本 0.1096%），成交价区间 103.17 至 150 元/股，耗资约 1.5 亿元达到原方案上限，回购股份将全部注销并减少注册资本。</p><p><a href="https://www.stcn.com/article/detail/4382465.html">证券时报 12 月 15 日公告报道</a></p></div><div class="bg-chips"><span class="chip s">天孚通信</span></div></div>
-<div class="bg-card red-l"><div class="bg-tag">非银金融 · 板块异动</div><h3 class="bg-title">AH 保险股午后下挫，资金年末兑现与银保停售传闻共振</h3><div class="bg-body"><p>12 月 15 日 A 股与港股保险指数分别跌 2.8% 与 1.8%，中国太保 A 股跌超 5%。东吴非银指出，市场传闻监管拟要求头部 8 家险企于 12 月 18 日停售 3 年交 10 年末内部收益率高于 2.2% 的银保产品，该类规范实则压降负债成本；下半年保险指数涨 9% 显著跑赢沪深 300（跌 19%），临近年末获利盘兑现是今日调整的主因。</p></div><div class="bg-chips"><span class="chip s">中国太保</span></div></div>
-<div class="bg-card gray-l"><div class="bg-tag">消费税 · 盈利拆账</div><h3 class="bg-title">摩托车消费税后移静态测算：厂家全扛仅影响净利 1.4% 至 2.6%</h3><div class="bg-body"><p>针对 2027 年起摩托车消费税后移至零售环节，按渠道毛利率 10%、所得税率 15% 做悲观下限测算（假设新增税负全部由整车厂承担）：春风动力、隆鑫通用与钱江摩托对应减少净利润分别约 2346 万元、2514 万元与 2505 万元，占 2025 年归母净利润比重分别为 1.40%、1.53% 与 2.56%。税收留存地方亦有助于推动武汉、大连等城市后续放开禁限摩。</p></div><div class="bg-chips"><span class="chip s">春风动力</span><span class="chip s">隆鑫通用</span><span class="chip s">钱江摩托</span></div></div>
+  <article class="bg-card accent-l">
+    <div class="bg-tag">具身路线分歧 · 数采与端侧模组</div>
+    <h3 class="bg-title">Skydive 与 JEPA 引发数采板块盘中剧烈波动，机构重申高频力控与触觉缺口</h3>
+    <div class="bg-body">
+      <p>浙大博士生孙俊涵 12 月 13 日预告开源 JEPA（目前尚未公开论文与代码）叠加 Skydive 发布，引发早盘机器人数据采集与触觉标的急跌后修复。产业一线拆解指出，Skydive 实测决策周期约 0.63 秒（1.6Hz）且为纯视觉，解决的是 System 2 流程串联而非 30Hz 以上抓取力控（System 1）。行业真实有效触觉数据仍处百小时级，机构继续聚焦福莱新材（605488）与安培龙（301413），同赛道电子皮肤送样标的鹿山新材（603051）及端侧算力模组广和通（300638）、移远通信（603236）获资金扩散。</p>
+    </div>
+    <div class="bg-chips">
+      <span class="chip">福莱新材</span>
+      <span class="chip">安培龙</span>
+      <span class="chip">鹿山新材</span>
+      <span class="chip">广和通</span>
+    </div>
+  </article>
+
+  <article class="bg-card green-l">
+    <div class="bg-tag">全固态电池 · 后道加压与硫化锂</div>
+    <h3 class="bg-title">先惠技术落地主机厂全固态 PACK 首单，上海洗霸 120 吨硫化锂产线打通</h3>
+    <div class="bg-body">
+      <p>继宁德时代 250MWh 中试线环评公示单列温等静压后，卖方 12 月 16 日交流更新称，先惠技术（688155）已于 12 月初落地主机厂一期全固态 PACK 订单（金额不足 2000 万元，新增至少 7MPa 加压工艺，量产后道价值量较液态线增 30%–50%），并新获灵巧手丝杠装配及台达 AI 算力电源设备订单；上海洗霸（603200）120 吨硫化锂产线全线打通、良率超 95%，硅碳负极预计 2027Q1 完成技改并转向消费级高附加值产品。</p>
+    </div>
+    <div class="bg-chips">
+      <span class="chip">先惠技术</span>
+      <span class="chip">上海洗霸</span>
+    </div>
+  </article>
+
+  <article class="bg-card blue-l">
+    <div class="bg-tag">煤价新高 × 消费制造出口</div>
+    <h3 class="bg-title">秦皇岛 5500K 动力煤现货站稳千元上方，11 月全地形车与大排量摩托出口提速</h3>
+    <div class="bg-body">
+      <p>12 月中旬强寒潮叠加北方港口库存处于近五年同期低位，<a href="https://m.21jingji.com/article/20261216/herald/b3c86efc3a290097a2b35f27e4679d3f.html" target="_blank" rel="noopener">秦皇岛 5500 大卡动力煤现货平仓价</a>报 1020–1033 元/吨，现货强势与 9 月以来煤炭股普遍回调逾 30% 形成背离。消费制造侧，中国摩托车商会 11 月统计显示，全地形车出口 6.41 万辆（同比增 63%、创年内单月增速新高），250cc 以上大排量燃油摩托销量 10.63 万辆（同比增 74%）；伊利股份调研反馈经销商库存由高位 40 天压降至 20 天，Q4 液奶增速回暖。</p>
+    </div>
+    <div class="bg-chips">
+      <span class="chip">陕西煤业</span>
+      <span class="chip">兖矿能源</span>
+      <span class="chip">伊利股份</span>
+    </div>
+  </article>
+
+  <article class="bg-card purple-l">
+    <div class="bg-tag">境外宏观 × 可转债筹码</div>
+    <h3 class="bg-title">美核心 PPI 超预期与欧日 PMI 分化，可转债百元溢价率压至 27.8%</h3>
+    <div class="bg-body">
+      <p>12 月 16 日披露的境外宏观数据分化：美国 11 月零售销售环比持平、PPI 同比 5.7% 低于预期（5.9%），但核心 PPI 环比涨 0.4% 超预期（0.2%）；欧元区 12 月制造业 PMI 初值 52.1 低于预期（52.9），日本则由 53.6 升至 54.8。国内固收方面，国海固收策略指出，可转债百元溢价率已从 7 月末 41.8% 回落至 27.8%，存量余额 4672.8 亿元而 2027 年底前退出缺口约 1434 亿元，9 月以来强赎公告骤降至仅 2 次，低价偏债券不对称性抬升。</p>
+    </div>
+  </article>
 </div>
-<div class="section-hd"><span class="section-num">WATCH</span><h2 class="section-title" id="track" tabindex="-1">跟踪变量</h2><div class="section-rule"></div></div>
-<div class="watch-wrap"><table aria-label="跟踪变量" class="watch-table" role="table"><thead role="rowgroup"><tr role="row"><th id="watch-col-0" role="columnheader" scope="col">跟踪对象</th><th id="watch-col-1" role="columnheader" scope="col">验证窗口</th><th id="watch-col-2" role="columnheader" scope="col">观察指标</th><th id="watch-col-3" role="columnheader" scope="col">何时需要调整判断</th></tr></thead><tbody role="rowgroup">
-<tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">灵巧手与执行层部件</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年底至 2027 年一季度</td><td data-label="观察指标" headers="watch-col-2" role="cell">核对恒帅股份手电机出货、田中精机 RFQ 定点、铁流股份柔轮周产 2.5 万件爬坡及安培龙 12 月 21 日解禁减持</td><td data-label="改判条件" headers="watch-col-3" role="cell">若北美整机厂手部方案大改或周度拉货慢于指引，按百万台定价的部件估值将承压</td></tr>
-<tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">源杰科技大功率光芯片</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年四季度至 2027 年上半年</td><td data-label="观察指标" headers="watch-col-2" role="cell">跟踪 A/B 客户合计 35.24 亿元订单的季度交付、产能爬坡与 100G EML 放量</td><td data-label="改判条件" headers="watch-col-3" role="cell">若外延片与芯片良率拖累交付节奏，订单兑现为报表收入的周期将被拉长</td></tr>
-<tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">宁德时代全固态中试线</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年底至 2027 年上半年</td><td data-label="观察指标" headers="watch-col-2" role="cell">跟踪 250MWh 环评批复、温等静压与干法电极设备招标落地及工信部专项测试通过率</td><td data-label="改判条件" headers="watch-col-3" role="cell">若中试线招标推迟或 2027 年上半年模组抽查未达标，2027 下半年千台级装车节点将后移</td></tr>
-<tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">清洁电器与割草机份额</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年 12 月至 2027 年一季度</td><td data-label="观察指标" headers="watch-col-2" role="cell">核对科沃斯、石头科技双线份额与销售费用率，及九号公司欧美冬春割草机出货</td><td data-label="改判条件" headers="watch-col-3" role="cell">若价格战在明年春促重燃或海外渠道去库慢于预期，费用率下行红利将收窄</td></tr>
-<tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">OpenAI Skydive 商业化</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年一季度</td><td data-label="观察指标" headers="watch-col-2" role="cell">跟踪 Windows 版上线时间、OSWorld 端到端准确率迭代及企业版付费留存</td><td data-label="改判条件" headers="watch-col-3" role="cell">若准确率长期停留在 75% 附近未能突破，桌面操控将仍局限于个人轻量副驾场景</td></tr>
-</tbody></table></div>
-<div class="section-hd"><span class="section-num">STOCK WATCH</span><h2 class="section-title" id="stocks" tabindex="-1">高频标的速览</h2><div class="section-rule"></div></div>
+
+<div class="section-hd">
+  <span class="section-num">04</span>
+  <h2 class="section-title" id="watchlist" tabindex="-1">跟踪变量 WATCH LIST</h2>
+  <div class="section-rule"></div>
+</div>
+
+<div class="watch-wrap">
+  <table class="watch-table">
+    <thead>
+      <tr>
+        <th>跟踪对象</th>
+        <th>验证窗口</th>
+        <th>观察指标</th>
+        <th>何时需要调整判断</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="跟踪对象">Optimus 排产与超充站部署</td>
+        <td data-label="验证窗口">2027Q1–Q2（特斯拉季报与渠道排产）</td>
+        <td data-label="观察指标">核心 Tier 1 实际周交付量、资本开支指引及奥斯汀 120 车位超充站实机测试视频</td>
+        <td data-label="改判条件">若 2027Q1 末渠道周产仍停留在 3000–5000 台区间且 Tier 1 未上调扩产资本开支，则下调 T 链业绩斜率预期</td>
+      </tr>
+      <tr>
+        <td data-label="跟踪对象">机器人机身散热方案定点</td>
+        <td data-label="验证窗口">2027Q1–H1</td>
+        <td data-label="观察指标">同星科技散热模组定点公告、奥迪威压电微射流/液泵在灵巧手样机中的实装率</td>
+        <td data-label="改判条件">若头部本体通过电机效率优化绕开主动液冷/压电方案、仅保留被动导热，则散热由主线降格为普通配件</td>
+      </tr>
+      <tr>
+        <td data-label="跟踪对象">北美云厂商 2027 CapEx 指引</td>
+        <td data-label="验证窗口">2027 年 1–2 月美股科技财报季</td>
+        <td data-label="观察指标">谷歌、微软、Meta 2027 资本开支指引与美银 FMS“56% 预期削减 CapEx”的对账结果</td>
+        <td data-label="改判条件">若两家以上头部云厂商明确下调 2027 资本开支增速，则 Skydive 吞吐逻辑难抵估值压缩，下调海外光通信弹性</td>
+      </tr>
+      <tr>
+        <td data-label="跟踪对象">字节世界模型与视频迭代</td>
+        <td data-label="验证窗口">2027Q1（Seedance 3.0 发布）</td>
+        <td data-label="观察指标">Seed-World 1.0 结束定向邀约后的付费转化、火山方舟 IP 版权中心签约片单</td>
+        <td data-label="改判条件">若 Seed-World 长期停留在预览测试且无商业化定价，则内容端催化收窄回视频工具降本而非互动剧扩容</td>
+      </tr>
+      <tr>
+        <td data-label="跟踪对象">上海艾录收购博志金钻交割</td>
+        <td data-label="验证窗口">2027Q1 交割及 2027 中报</td>
+        <td data-label="观察指标">博志金钻 51% 股权过户进度、美系 CPO 客户转批量订单金额及 2027 年半年度净利兑现率</td>
+        <td data-label="改判条件">若 2027H1 标的实际净利显著落后 4000 万元年度承诺进度，则需重估 2.86 亿元商誉减值风险</td>
+      </tr>
+      <tr>
+        <td data-label="跟踪对象">美 MATCH 法案立法进展</td>
+        <td data-label="验证窗口">2027 年上半年美国国会日程</td>
+        <td data-label="观察指标">法案是否最终并入国防授权等正式法律生效、150 天盟国对齐条款的最终文本范围</td>
+        <td data-label="改判条件">若射频电源与匹配器条款在两院协商中被剔除，国产真空电容器切换节奏将回归常规扩产周期</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="section-hd">
+  <span class="section-num">05</span>
+  <h2 class="section-title" id="tickers" tabindex="-1">高频标的速览</h2>
+  <div class="section-rule"></div>
+</div>
+
 <div class="ticker-grid">
-<div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">恒帅股份</h3></div><div class="ticker-right"><div class="ticker-logic">微电机与清洗系统。灵巧手两款微电机通过验证并获批量订单，同时配套北美无人出租车 ADAS 清洗系统。</div><div class="ticker-source">产业链跟踪整理</div></div></div>
-<div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">源杰科技</h3></div><div class="ticker-right"><div class="ticker-logic">高速光芯片龙头。11 月至 12 月连续斩获 B/A 客户合计 35.24 亿元大功率激光器芯片订单，订单能见度延至 2028 年。</div><div class="ticker-source"><a href="https://www.stcn.com/article/detail/4382086.html">12 月 15 日公告报道</a> ／ <a href="https://www.cls.cn/detail/2175846">11 月 13 日订单报道</a></div></div></div>
-<div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">科沃斯</h3></div><div class="ticker-right"><div class="ticker-logic">扫地机与多品类服务机器人。竞对收缩下国内线上份额升至 35.7%，三季度销售费用率同比降 6.6 个百分点至 24.6%。</div><div class="ticker-source"><a href="https://m.yicai.com/news/103483128.html">第一财经行业报道</a></div></div></div>
-<div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">威派格</h3></div><div class="ticker-right"><div class="ticker-logic">智慧水务并购切入导热粉体。拟现金 4.34 亿元控股福建臻璟 64.29% 股权，标的氮化铝填料粉体已批量供货汉高。</div><div class="ticker-source"><a href="https://feng.ifeng.com/c/8yh1xIJOKxn">并购梳理</a></div></div></div>
+  <article class="ticker-card">
+    <div class="ticker-left">
+      <h3 class="ticker-name">恒立液压</h3>
+      <span class="ticker-code">601100.SH</span>
+    </div>
+    <div class="ticker-right">
+      <div class="ticker-logic">T 链核心丝杠与线性执行器大市值龙头，受益 2027Q1 排产上修预期，机构配置权重居板块前列。</div>
+      <div class="ticker-source">阶段：T链核心丝杠配套 · 多家卖方联合覆盖</div>
+    </div>
+  </article>
+
+  <article class="ticker-card">
+    <div class="ticker-left">
+      <h3 class="ticker-name">双环传动</h3>
+      <span class="ticker-code">002472.SZ</span>
+    </div>
+    <div class="ticker-right">
+      <div class="ticker-logic">复用新能源车精密齿轮大批量制造与良率管控能力，对接多家海外头部本体，卖方预计 2027 年具身减速器收入超 5 亿元。</div>
+      <div class="ticker-source">阶段：精密减速器量产对接 · 中金/浙商/国金</div>
+    </div>
+  </article>
+
+  <article class="ticker-card">
+    <div class="ticker-left">
+      <h3 class="ticker-name">同星科技</h3>
+      <span class="ticker-code">301252.SZ</span>
+    </div>
+    <div class="ticker-right">
+      <div class="ticker-logic">并购无锡同为补齐精密机加工能力，与 AIDC 液冷热管理工艺同源，机器人散热模组推进送样定点。</div>
+      <div class="ticker-source">阶段：散热模组送样定点 · 西南智能制造</div>
+    </div>
+  </article>
+
+  <article class="ticker-card">
+    <div class="ticker-left">
+      <h3 class="ticker-name">福莱新材</h3>
+      <span class="ticker-code">605488.SH</span>
+    </div>
+    <div class="ticker-right">
+      <div class="ticker-logic">触觉传感与数据采集手套核心供应商，早盘受 JEPA/Skydive 路线分歧回调后修复，受益真机触觉数据稀缺缺口。</div>
+      <div class="ticker-source">阶段：触觉传感器批量交付 · 天风电新/国金机械</div>
+    </div>
+  </article>
+
+  <article class="ticker-card">
+    <div class="ticker-left">
+      <h3 class="ticker-name">上海艾录</h3>
+      <span class="ticker-code">301062.SZ</span>
+    </div>
+    <div class="ticker-right">
+      <div class="ticker-logic">拟 3.57 亿元现金控股博志金钻 51% 切入 Micro TEC 与光模块陶瓷基板，业绩承诺 2027–2029 年净利分别不低于 4000/6000/8000 万元。</div>
+      <div class="ticker-source">阶段：公告拟收购待交割 · <a href="https://finance.ifeng.com/c/8yaXv8PWlzi" target="_blank" rel="noopener">12月4日公告</a></div>
+    </div>
+  </article>
+
+  <article class="ticker-card">
+    <div class="ticker-left">
+      <h3 class="ticker-name">国力电子</h3>
+      <span class="ticker-code">688103.SH</span>
+    </div>
+    <div class="ticker-right">
+      <div class="ticker-logic">卡位半导体射频匹配器核心器件真空电容器，在美 MATCH 法案将射频电源纳入视野后承接国内设备与电源厂替代验证。</div>
+      <div class="ticker-source">阶段：国产半导体电源器件验证 · 中信电子</div>
+    </div>
+  </article>
 </div>
-<div class="section-hd"><span class="section-num">GLOSSARY</span><h2 class="section-title" id="terms" tabindex="-1">新词速查</h2><div class="section-rule"></div></div>
-<div class="gloss-wrap"><div class="gloss-grid">
-<div class="gc"><h3 class="gc-term">温等静压（WIP）</h3><div class="gc-def">在加热液体介质中向全固态电芯施加各向均匀高压的成型工艺，用于消除硫化物固态电解质与正负极界面的微米级孔隙。</div><div class="gc-why">界面接触电阻直接决定固态电池循环寿命，温等静压设备是全固态中试线区别于传统液态锂电产线的核心增量环节。</div></div>
-<div class="gc"><h3 class="gc-term">连续波激光器（CW 光源）</h3><div class="gc-def">持续稳定输出光功率的半导体激光器芯片，常作为硅光模块与共封装光学（CPO）的外置光源，由硅光调制器完成高速信号加载。</div><div class="gc-why">随着光模块向 800G、1.6T 与 CPO 演进，硅光方案渗透率提升直接拉动大功率 CW 激光器芯片单机用量与供需缺口。</div></div>
-</div></div>
-<div class="footer"><span class="footer-ts">VOL.154 · 2026.12.15</span><span class="footer-brand">产业投研日报 · 怀新投研</span><a class="back" href="#contents">返回目录</a></div>
-</body></html>
+
+<div class="section-hd">
+  <span class="section-num">06</span>
+  <h2 class="section-title" id="glossary" tabindex="-1">新词速查</h2>
+  <div class="section-rule"></div>
+</div>
+
+<div class="gloss-wrap">
+  <div class="gloss-grid">
+    <div class="gc">
+      <h3 class="gc-term">JEPA（联合嵌入预测架构）</h3>
+      <div class="gc-def">Joint Embedding Predictive Architecture，由 Yann LeCun 提出。与主流生成式大模型逐像素或逐词预测不同，JEPA 直接在抽象特征空间预测状态演化，跳过无关细节渲染。</div>
+      <div class="gc-why"><strong>为何重要：</strong>Meta V-JEPA 2 实验将机器人动作规划耗时由 240 秒压至 16 秒；减少冗余计算有助于多模态推理向端侧下沉，但近期国内团队的“开源预告”尚未公开论文与代码。</div>
+    </div>
+    <div class="gc">
+      <h3 class="gc-term">压电微射流（Piezoelectric Micro-Jet）</h3>
+      <div class="gc-def">利用压电陶瓷逆压电效应产生高频微幅振动，在无旋转电机与轴承条件下驱动微量气流或液流散热的主动热管理器件，整机厚度可压至 1.5mm 以下。</div>
+      <div class="gc-why"><strong>为何重要：</strong>灵巧手关节腔间隙常不足 2mm，传统 5mm 离心风扇无法装配；随着流式模型提高关节动作频次，压电微射流与微型液泵成为指尖和关节腔散热的候选方案。</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <span class="footer-ts">VOL.155 · 2026.12.16</span>
+  <span class="footer-brand">怀新投研 · 产业投研日报</span>
+  <a class="back" href="#contents">返回目录 ↑</a>
+</div>
+
+</body>
+</html>
