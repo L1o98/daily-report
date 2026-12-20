@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>产业投研日报 VOL.156 · 2026.12.17</title>
+<title>产业投研日报 VOL.157 · 2026.12.20</title>
 <style>
 :root{
   --ink:#2c1810;
@@ -75,7 +75,7 @@ a:focus-visible,summary:focus-visible,[id][tabindex]:focus-visible{
 .jump a{color:#663016;text-align:center;padding-block:11px;text-decoration:none}
 .jump a:hover,.jump a:focus-visible{color:#3b1a06;background:#f6ead7;text-decoration:underline;text-underline-offset:4px}
 
-/* Alert Bar */
+/* Alert Bar (Optional) */
 .alert-bar{background:#edf2f6;padding:13px 32px;border-bottom:1px solid #cedae3}
 .alert-label{color:#22476b}
 .alert-text{font-size:14px;line-height:1.66;color:#213b54}
@@ -248,20 +248,20 @@ a:focus-visible,summary:focus-visible,[id][tabindex]:focus-visible{
 </head>
 <body>
 <div class="masthead">
-  <div class="mast-top"><span class="mast-brand">产业投研日报</span><span class="mast-vol">VOL.156</span></div>
-  <h1 class="mast-title"><span class="headline-tail">Physical Intelligence 融资 15 亿美元发布 Pi-1，</span><span class="headline-tail">具身模型范式收敛撞上硬件产能放量</span></h1>
-  <div class="mast-subtitle">2026.12.17 · 星期四</div>
+  <div class="mast-top"><span class="mast-brand">产业投研日报</span><span class="mast-vol">VOL.157</span></div>
+  <h1 class="mast-title"><span class="headline-tail">英伟达发布 SuperSONIC 统一机器人控制策略，</span><span class="headline-tail">绕线设备追单与灵巧手散热升温</span></h1>
+  <div class="mast-subtitle">2026.12.20 · 星期日</div>
 </div>
 
 <div class="verdict-bar">
   <h2 class="verdict-label">■ 今日盘前速读</h2>
   <div class="verdict-text">
-    <div class="verdict-lead">美国机器人大模型公司 Physical Intelligence 刚以 <em>206 亿美元</em>估值融资超 <em>15 亿美元</em>，同步推出动作原生模型 Pi-1，将机器人连续自主干活时长拉长 10.5 倍至近 7 分钟；叠加 DeepSeek 一个月内连投四家具身公司、Agility Robotics 披露超 3 亿美元有条件订单，物理 AI 板块情绪再度升温。模型侧范式收敛并未缩减硬件与真实触觉数采需求，反倒把短线资金博弈焦点拉向 2027 年产能紧缺的丝杠、灵巧手新工艺与端侧开发平台。</div>
+    <div class="verdict-lead">英伟达周末发布人形机器人统一视觉策略 SuperSONIC，让宇树 G1 用同一套系统跨场景爬楼梯、开关门和抓取，室外楼梯成功率达 <em>97.2%</em>；日本绕线机龙头日特电机同期再获约 55 亿日元北美人形机器人电机设备追单，累计订单升至 <em>239 亿日元</em>。板块成交占比升至全 A 的 3.9% 引发短线拥挤分歧，资金焦点正从整机周产预期转向绕线/磨床设备、灵巧手散热与工业控制频率边界。</div>
     <div class="radar-box">
-      <div class="radar-item"><a href="#sig-med">手术机器人：</a>卫健委“十五五”腔镜新增额度大增 144% 至 1362 台，超研股份 20cm 涨停。</div>
-      <div class="radar-item"><a href="#sig-opt">光芯片与无源：</a>意法半导体签 AWS 数十亿美元激光器长协，光迅子公司技术变现与 Shuffle 放量共振。</div>
-      <div class="radar-item"><a href="#sig-gws">AI 生态与安全：</a>谷歌 Workspace 明年征“Agent 税”并 30 天清记忆，反推端侧硬件与安全网关突围。</div>
-      <div class="radar-item"><a href="#sig-uas">无人与反无：</a>美防长公布 117 亿美元无人计划、反无占 49 亿居首，叠加国内“十五五”低空安全基建。</div>
+      <div class="radar-item"><a href="#sig-chip">半导体管制：</a>美众院本周拟脱离 NDAA 单独快审 MATCH，长鑫芯越 5,000 万元入股联讯子公司。</div>
+      <div class="radar-item"><a href="#sig-pqc">抗量子安全：</a>微软将迁移节点提前两年至 2027 年底，工行农行 150 亿元直投国家互联网基金。</div>
+      <div class="radar-item"><a href="#sig-ai">海外算力链：</a>Anthropic 拟融 170 亿美元买芯片推升费半周涨 11.2%，但存储现货四连跌破百万点。</div>
+      <div class="radar-item"><a href="#sig-oil">能源与航运：</a>中美初探原油赴华炼制但仍受制 20% 关税，SCFI 四连涨至 3,812.91 点。</div>
     </div>
   </div>
 </div>
@@ -278,132 +278,127 @@ a:focus-visible,summary:focus-visible,[id][tabindex]:focus-visible{
 
 <div class="alert-bar">
   <h2 class="alert-label">■ 今日操盘策略</h2>
-  <div class="alert-text">上证指数 12 月 4 日收于 3618 点、今日收报 <em>3616 点</em>，昨日低开高走、今日高开低走，已连续 <em>13 个交易日</em>窄幅横盘。横盘拉长终将变盘，但在方向走出前不必主观预判，维持观望应对；若明日上午走弱，<em>90 分钟周期下午两点</em>将出现序列低点（过去 13 天横盘中未现一次序列），若上午走强则序列重排。当前各周期均无大级别高低点，短线涨跌空间整体受限。</div>
+  <div class="alert-text">上证指数连续 <em>10 个交易日</em>窄幅横盘，十日前收于 3618 点、上周五收报 <em>3619 点</em>，日内高开低走与低开高走交替、波动极小。盘整格局本周有望打破，但当前位置缺乏统计概率优势，操作上<em>不提前预判方向</em>，等市场自行走出选择。<em>3455 点低点</em>支撑力度较强，短期即便向下回探也不必过度担忧，只是会放缓节奏；推进速度越快越偏向主动上升，越慢越偏向反弹修复。前期跌幅充分提供较高安全边际，大方向保持<em>坚定看涨</em>。多数人的亏损往往源自行情高热、共识确立后才重仓入场，当下平淡期反倒对应更有利的赔率。</div>
 </div>
 
 <div class="section-hd"><span class="section-num">HERO</span><h2 class="section-title" id="lead" tabindex="-1">今日主线</h2><div class="section-rule"></div></div>
 <div class="hero-wrap">
   <div class="hero-card">
     <div class="hero-inner">
-      <div class="hero-pill-row"><span class="pill pill-hot">物理 AI · 大模型与量产共振</span></div>
-      <h3 class="hero-title"><span class="headline-tail">PI 携 15 亿美元推出动作原生模型 Pi-1，</span><span class="headline-tail">DeepSeek 连投具身与 T 链工艺迭代共振</span></h3>
+      <div class="hero-pill-row"><span class="pill pill-hot">物理 AI · 控制框架与设备追单</span></div>
+      <h3 class="hero-title"><span class="headline-tail">英伟达发布 SuperSONIC 统一机器人视觉策略，</span><span class="headline-tail">日特电机追单强化设备先行主线</span></h3>
       <div class="hero-body">
-        <p>12 月 16 日，美国具身基础模型公司 Physical Intelligence（PI）宣布完成超 <em>15 亿美元</em>新融资（Avenir、Lux Capital 领投，<a aria-label="估值升至 206 亿美元（CNA 报道）" href="https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376">估值升至 206 亿美元</a>），同步发布新一代模型 <a aria-label="Pi-1（Unite.AI 技术拆解）" href="https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/">Pi-1</a>。区别于传统路线在视觉语言模型上后挂动作头，Pi-1 以 80 亿参数语言模型初始化，在预训练阶段将视觉、语言与机器人动作联合建模；在 8 个陌生真实环境的 600 余小时真机评测中，50% 物理任务时域从上代 Pi-0.7 的 39 秒拉长至 <em>6 分 53 秒</em>（413 秒），消融实验显示改回传统外挂方案后每小时成功次数从 9.8 次掉至 3.4 次。同日，Agility Robotics 披露 <a aria-label="Digit 5 累计获超 3 亿美元有条件订单（GlobeNewswire 新闻稿）" href="https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html">Digit 5 累计获超 3 亿美元有条件订单</a>（约 1000 台，拟于 CES 2027 首秀）；国内工商变更显示 DeepSeek 关联公司入股理格万物，为一个月内连投的第四家具身企业。</p>
+        <p>12 月 18 日，英伟达 GEAR 实验室发布人形机器人统一视觉策略 <a aria-label="SuperSONIC（英伟达项目页）" href="https://nvlabs.github.io/SuperSONIC/">SuperSONIC</a>，部署于搭载 Jetson Thor 算力背包的宇树 G1 EDU 上，仅靠 RGB 相机实现跨场景走路、爬楼梯、开关门与抓取。根据<a aria-label="真机测试报告（Humanoids Daily）" href="https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation">真机测试报告</a>，室外楼梯 176 趟完成 171 趟（成功率 <em>97.2%</em>），陌生房间导航 184 次成功 178 次，桌面抓取成功率 94%、地面 78%，开关门及抽屉成功率 78%；架构上分为 System 0 全身控制（50Hz 驱动 29 关节，3,328 小时动作数据）、System 1 短程规划（8,827.9 小时仿真加 1,467.5 小时遥操作）与接入 GPT-6 Astra 及 Skydive 的 System 2 任务层。国内端，12 月 19 日<a aria-label="众擎 T800 原地空翻三周（IT之家）" href="https://www.ithome.com/1/044/525.htm">众擎 T800 原地空翻三周</a> 1080 度稳稳落地，优必选发布 Thinker-RSI 将高层规划 Token 消耗压降 87% 至 96%。</p>
         <div class="clash-grid">
           <div class="clash-col">
             <span class="clash-tag">国内卖方解读：</span>
-            <p>多家机械与人工智能卖方将 Pi-1 与 OpenAI Skydive 零样本控臂串联，认为“通用大脑 + 端侧轻量化世界模型”分层路线加速收敛，叠加特斯拉 T 链丝杠 2027 年周产指引由 4000 台向 1 万台爬坡，板块正从主题炒作切换至 2027–2028 年核心零部件产能紧缺交易。</p>
+            <p>多家机械与电新卖方认为通用大脑收敛叠加上游核心供应商年底周产向 2,000 台爬坡，T 链 2026Q4 至 2027Q1 将出现报表收入拐点；虽然本周机器人成交占比升至全 A 的 3.9%（环比加 1 个百分点）触发部分拥挤指标，但板块指数本身仍在低位，与过往高位拥挤形态不同。</p>
           </div>
           <div class="clash-col overseas">
             <span class="clash-tag">海外报道与实测：</span>
-            <p>海外一线聚焦成本与工程边界：<a aria-label="Computerworld 报道（Computerworld）" href="https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html">Computerworld</a> 指出 Skydive 实时视频流伴随高 Token 账单与权限隐私风险；PI 自身耗费超 1 万次实验与 600 小时真机采集才将连续作业推近 7 分钟，纯视觉或无标注视频仍缺少高频力反馈与接触力数据，真机数采并未被算法替代。</p>
+            <p>工程与财报口径划出硬边界：Skydive 实时操作频率约 5 次/秒（间隔约 200 毫秒），远低于工业 PLC 所需的 100 次/秒以上（1 至 10 毫秒），接触力控制仍离不开底层控制器；SuperSONIC 代码与权重尚未上线；<a aria-label="日特电机追单公告（BigGo 报道）" href="https://finance.biggo.com/news/9f0acd0c-26eb-42cf-87ad-99d4fa9f3c56">日特电机 239 亿日元北美机器人电机设备订单</a>（含 12 月 15 日新增 55 亿日元）须等到 2028 年 3 月止财年及以后确认收入。</p>
           </div>
         </div>
-        <p>模型收敛反而抬升了硬件工艺的迭代斜率。产业链调研显示，北美大客户 V4 灵巧手空间高度紧凑，小模数齿轮与异形结构件加速转向近净成形的 MIM（金属注射成形）工艺以降低 CNC 加工成本，电机环节则倾向空心杯方案自制并向上游绕线设备发去 RFQ 询价；同时，连续高负载运行推高躯干与关节散热需求，液冷方案正由算力机柜外溢至机器人本体。</p>
-        <p>短线资金在板块内沿三条具象线索扩散：一是直接挂钩 PI 生态的端侧开发与数采硬件（<strong>广和通</strong>自研 Fibot 平台早在 2024 年底便用于 PI 数据采集，并率先支持 Pi-0.6 端侧部署）；二是北美大客户产能与新工艺增量（丝杠扩产核心<strong>五洲新春</strong>、灵巧手 MIM 工艺核心<strong>东睦股份</strong>、空心杯绕线设备获 RFQ 询价的<strong>田中精机</strong>、新增 5 款膜内上漆件且 V4 单机价值量 5000 元的<strong>日盈电子</strong>）；三是机器人液冷散热分支（智元入股子公司温擎智控 4.76% 的<strong>东方电热</strong>，机器人散热单机价值量超 1 万元）。</p>
+        <p>量产爬坡正把供应链痛点推向设备产能与关节散热。一体化关节将电机、减速器与驱动板塞入巴掌大腔体，内部常年维持 45 至 60℃，电机超 100℃ 即停摆，而空气导热系数仅为水的 1/23，风冷逼近物理极限，灵巧手散热因此收敛至微泵微流道、压电风扇与柔性导热材料三条方案。同时，北美大客户灵巧手向空心杯方案演进叠加绕线机龙头连获追单，验证了设备先行逻辑。</p>
+        <p>短线资金在板块内部正沿三条线索轮动：一是设备先行（获 V3 试制产线订单并引入日特电机技术专家的<strong>田中精机</strong>、布局磨床合作链的<strong>天创股份</strong>）；二是散热新变量（依托 FOC 电机驱动芯片迁移微泵散热方案的<strong>峰岹科技</strong>，以及切入本体液冷的<strong>同星科技</strong>、<strong>征和工业</strong>）；三是周产爬坡核心件（丝杠扩产至 2027Q1 周产 4,000 台目标的<strong>五洲新春</strong>、滚珠丝杠单机 ASP 望达 1.2 至 1.3 万元的<strong>浙江荣泰</strong>，以及新增 5 款膜内上漆结构件、单机价值量 5,000 元的<strong>日盈电子</strong>）。</p>
       </div>
-      <details class="references"><summary>查阅核心来源</summary><div class="hero-source"><a href="https://www.channelnewsasia.com/business/physical-intelligence-launches-new-model-after-raising-15-billion-in-new-round-source-says-6721376">CNA 融资与估值报道</a> ／ <a href="https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/">Unite.AI Pi-1 拆解</a> ／ <a href="https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html">Agility Digit 5 新闻稿</a> ／ <a href="https://www.computerworld.com/article/4261810/chatgpts-new-skydive-computer-control-agent-raises-cost-and-privacy-concerns.html">Computerworld Skydive 评测</a></div></details>
-      <div class="chip-row"><span class="chip">广和通</span><span class="chip">五洲新春</span><span class="chip">东睦股份</span><span class="chip">田中精机</span><span class="chip">日盈电子</span><span class="chip">东方电热</span></div>
+      <details class="references"><summary>查阅核心来源</summary><div class="hero-source"><a href="https://nvlabs.github.io/SuperSONIC/">英伟达 SuperSONIC 项目页</a> ／ <a href="https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation">Humanoids Daily 实测</a> ／ <a href="https://finance.biggo.com/news/9f0acd0c-26eb-42cf-87ad-99d4fa9f3c56">日特电机 239 亿日元订单</a> ／ <a href="https://www.ithome.com/1/044/525.htm">IT之家众擎 T800 报道</a></div></details>
+      <div class="chip-row"><span class="chip">田中精机</span><span class="chip">天创股份</span><span class="chip">峰岹科技</span><span class="chip">同星科技</span><span class="chip">征和工业</span><span class="chip">五洲新春</span><span class="chip">浙江荣泰</span><span class="chip">日盈电子</span></div>
     </div>
   </div>
 </div>
 
 <div class="context-bar sentiment-bar"><h2 class="ctx-label" id="voices" tabindex="-1">■ 市场声音</h2>
-  <div class="ctx-item"><div class="ctx-who">本土媒体</div><div class="ctx-text"><span class="ctx-hook">“物理 AI 正在从产品发布和单次演示，转向真实制造与场景验证。”</span> 报道指出，随着大模型在真实物理环境中的运动控制与交互能力增强，人形机器人与智能产线成为核心载体，国内外厂商正由单次演示加速切入真实产线验证。<span class="ctx-meta">财联社 · 12 月 17 日 · <a href="https://api3.cls.cn/share/article/2564612">原文</a></span></div></div>
-  <div class="ctx-item"><div class="ctx-who">外资机构观点</div><div class="ctx-text"><span class="ctx-hook">“2027 年全球人形机器人出货有望翻倍至 <em>20 万台</em>，但千万小时级训练中力觉与触觉数据仍是核心瓶颈。”</span> 高盛分析师杜茜（Jacqueline Du）在最新具身专题中指出，早期规模化落地集中在 3C 电子、果链代工与半导体晶圆厂，零部件优选基本面扎实的平台型自动化厂商。<span class="ctx-meta">高盛研究部（长桥转述） · 12 月 · <a href="https://longbridge.com/en/news/309016895">查看转述稿</a></span></div></div>
-  <div class="ctx-item"><div class="ctx-who">海外媒体</div><div class="ctx-text"><span class="ctx-hook">“伊朗冲突推高能源通胀，欧洲央行周四或迎年内第三次加息，G7 面临 1960 年来首次单月同步紧缩。”</span> 彭博调查显示经济学家普遍预计欧央行将存款利率上调至 <em>2.75%</em> 且明年 3 月或再加一次，霍尔木兹海峡航运扰动与法国财政风险同步牵动全球无风险利率定价。<span class="ctx-meta">彭博社 · 12 月 17 日 · <a href="https://www.bloomberg.com/news/articles/2026-12-17/ecb-interest-rates-iran-war-inflation-decision-guide">原文</a></span></div></div>
+  <div class="ctx-item"><div class="ctx-who">本土媒体</div><div class="ctx-text"><span class="ctx-hook">“具身智能一级市场自 9 月起明显降温，资本不再广撒网讲概念。”</span> 报道指出，投资机构月均出手额较上半年回落，评估重心转向核验真实商业订单、营收体量与交付节点，产业资本和国资基金在后续轮次中的话语权提升。<span class="ctx-meta">虎嗅 · 12 月 · <a href="https://www.huxiu.com/article/4912800.html">原文</a></span></div></div>
+  <div class="ctx-item"><div class="ctx-who">外资机构观点</div><div class="ctx-text"><span class="ctx-hook">“夏季转向谨慎 4 个月后，我们首次恢复看多 AI 交易。”</span> Citadel Securities 宏观策略主管 Frank Flight 在报告《Leaning Bull-ai-sh》中表示，Ramp 数据指向 12 月企业 AI 支出有望双位数再加速，支出加权 Token 价格较 11 月低点反弹 <em>60%</em>，AI 基建板块远期市盈率已消化至约 18.3 倍。<span class="ctx-meta">Citadel Securities · 12 月中旬 · <a href="https://www.citadelsecurities.com/news-and-insights/global-macro-strategy/leaning-bull-ai-sh/">原文</a></span></div></div>
+  <div class="ctx-item"><div class="ctx-who">海外媒体</div><div class="ctx-text"><span class="ctx-hook">“美欧日三大央行年末再度同步加息，日本利率升至 31 年新高。”</span> 12 月 17 日欧央行加息 25bp 至 <em>2.75%</em>（年内第三次），18 日日本央行以 7:2 加息 25bp 至 <em>1.50%</em>（1995 年 4 月以来最高）；美元指数连涨 8 周至 106.44，叠加中东航运扰动推升布油周涨 6.19% 至 90.02 美元/桶，全球无风险利率延续高位约束。<span class="ctx-meta">朝鲜日报英文版 · 12 月 18 日 · <a href="https://www.chosun.com/english/market-money-en/2026/12/18/MGVS6RGDRJDHTF62SQUBPQWZFM/">原文</a></span></div></div>
 </div>
 
 <div class="section-hd"><span class="section-num">SIGNAL</span><h2 class="section-title" id="signals" tabindex="-1">今日信号</h2><div class="section-rule"></div></div>
 <div class="sig-grid">
-  <div class="sig-card hot" id="sig-med">
+  <div class="sig-card hot" id="sig-chip">
     <div class="sig-inner">
-      <div class="hero-pill-row"><span class="pill pill-hot">医疗器械 · 十五五配置规划</span></div>
-      <h3 class="sig-title">卫健委“十五五”腔镜手术机器人新增额度大增 144%，盘面首日爆发</h3>
+      <div class="hero-pill-row"><span class="pill pill-hot">半导体 · 出口管制与国产扩产</span></div>
+      <h3 class="sig-title">美众院本周拟单独快审 MATCH 法案，长鑫芯越入股联讯子公司</h3>
       <div class="sig-body">
-        <p>12 月 16 日，国家卫健委印发<a aria-label="“十五五”大型医用设备配置规划通知（国卫财务发〔2026〕31 号）" href="https://www.nhc.gov.cn/caiwusi/c100043/202612/7f99edd9a4b64273999600a8fbd37033.shtml">《关于印发“十五五”大型医用设备配置的规划数量和标准的通知》</a>（国卫财务发〔2026〕31 号），全国新增配置 4,009 台（较“十四五”增 10%）。结构高度分化：腹腔内窥镜手术系统新增规划达 <em>1,362 台</em>（较“十四五”559 台大增 <em>143.6%</em>，占乙类新增比重由 15.8% 跃升至 35.0%），山东、江苏、北京、浙江四省市合计占 406 台；同期 PET-CT（-7%）、常规放疗（-20%）与质子放射系统（-34%）额度均收缩。</p>
-        <p>规划向人口大省及地市级三级医院扩容下沉，今日 A 股手术机器人板块率先走强，绑定海外手术机器人超声图像引导方案且获 FDA 注册的<strong>超研股份</strong> 20cm 涨停；产业链同时指向参股思哲睿（康多腔镜机器人）13.43% 股权的<strong>博实股份</strong>、全骨科机器人龙头<strong>天智航</strong>，以及港股远程手术系统刚获欧盟 CE 认证的精锋医疗与年内图迈订单破 400 台的微创机器人。</p>
+        <p>12 月 18 日美国商务部 BIS 将 <a aria-label="47 个实体纳入实体清单（CASRAI 报道）" href="https://casrai.org/news/us-adds-47-entities-entity-list-ai-chip-diversion-2026">47 个实体纳入实体清单</a>（横跨 12 地，台湾占 12 个实体/个人），直指先进 AI 芯片转运。此前 FY2027 NDAA 在众院快审受阻后，限制半导体设备与维保的 <a aria-label="MATCH 法案 H.R.8170（众院文本）" href="https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ih.pdf">MATCH 法案（H.R.8170）</a>已脱离主法案、列入 12 月 21 日当周众院快速审议清单（需 2/3 多数通过）。同期外媒披露英伟达暂停 L20、RTX Pro 5000/6000D 对华出货，华为则向供应商给出 2027 年超 200 万颗 AI 芯片规划目标（大摩测算国内 HBM3e 供给当年仅支撑约 80 万颗）。</p>
+        <p>国内测试与先进封装环节迎来产业资本实投。12 月 18 日晚<strong>联讯仪器</strong>公告子公司武汉联讯引入<a aria-label="长鑫芯越 5,000 万元增资（东方财富报道）" href="https://emwap.eastmoney.com/a/202612183959419558.html">长鑫芯越 5,000 万元增资</a>（持股 16.67%），聚焦高速存储 FT 测试与 HBM KGD 设备；12 月 16 日<strong>晶合集成</strong>公告拟出资 <a aria-label="1.5 亿元参设景芯集成（东方财富报道）" href="https://wap.eastmoney.com/a/202612163957098667.html">1.5 亿元参设景芯集成</a>（持股 27.27%），切入 2.5D/3D 硅中介层与混合键合。算力芯片侧，<strong>海光信息</strong>于 12 月 15 日发布 DCU-4G（288GB 显存、7.2TB/s 带宽），预计 2027Q1 出炉云厂初测；材料侧 11 月浙江省靶材出口同比增 45.5%（对韩均价涨 83.6%，映射<strong>江丰电子</strong>出海景气）。</p>
       </div>
-      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://www.nhc.gov.cn/caiwusi/c100043/202612/7f99edd9a4b64273999600a8fbd37033.shtml">国家卫健委国卫财务发〔2026〕31 号通知</a></div></details>
+      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://casrai.org/news/us-adds-47-entities-entity-list-ai-chip-diversion-2026">BIS 47 实体清单报道</a> ／ <a href="https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ih.pdf">MATCH 法案 H.R.8170</a> ／ <a href="https://emwap.eastmoney.com/a/202612183959419558.html">联讯仪器增资报道</a> ／ <a href="https://wap.eastmoney.com/a/202612163957098667.html">晶合集成参设公告</a></div></details>
     </div>
-    <div class="sig-chips"><span class="chip">超研股份</span><span class="chip">博实股份</span><span class="chip">天智航</span></div>
+    <div class="sig-chips"><span class="chip">联讯仪器</span><span class="chip">晶合集成</span><span class="chip">海光信息</span><span class="chip">江丰电子</span></div>
   </div>
 
-  <div class="sig-card orange" id="sig-opt">
+  <div class="sig-card orange" id="sig-pqc">
     <div class="sig-inner">
-      <div class="hero-pill-row"><span class="pill pill-data">光通信 · 芯片锁单与无源增量</span></div>
-      <h3 class="sig-title">ST 签 AWS 数十亿美元激光器长协，光迅子公司变现与 Shuffle 放量共振</h3>
+      <div class="hero-pill-row"><span class="pill pill-data">网络安全 · 抗量子升级</span></div>
+      <h3 class="sig-title">微软将抗量子迁移提前两年至 2027 年底，工行农行 150 亿元直投国家基金</h3>
       <div class="sig-body">
-        <p>12 月 16 日，意法半导体（ST）宣布与 AWS 签署第二份多年、<a aria-label="数十亿美元 InP CW 激光器供货协议（ST 新闻稿）" href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html">数十亿美元 InP CW 激光器供货协议</a>（同步向 AWS 发行最高 1,360 万股认股权证），并披露<a aria-label="受让法国 Almae Technologies 激光器技术与产能（ST Lumiere 发布稿）" href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html">受让法国 Almae 激光器技术与产能</a>、在图尔投超 2.5 亿美元扩产。Almae 为<strong>光迅科技</strong>穿透持股约 48.53% 的控股子公司，对应公司 11 月底披露的<a aria-label="2.5 亿美元初始许可对价（新浪财经报道）" href="https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaewtz3060821.shtml">2.5 亿美元初始许可对价</a>及最高 5,000 万美元量产里程碑款。</p>
-        <p>云厂商直接绕过中间环节锁定光芯片产能，与此前<strong>源杰科技</strong>连签两笔 17 亿元级大功率激光器订单相互印证。无源侧，CPO/NPO 交换机高密度光纤重排催生纯增量器件 Shuffle Box（单台交换机价值约 2,500 美元），<strong>杰普特</strong> 2026 年已获北美客户 V 累计<a aria-label="1.63 亿美元光连接订单（东方财富报道）" href="https://wap.eastmoney.com/a/202610123892875888.html">1.63 亿美元（约 11.1 亿元）光连接订单</a>，国内光柔性板厂商<strong>太辰光</strong>及天孚通信、仕佳光子同步卡位 2027 年起量窗口。</p>
+        <p>12 月 18 日，微软 Azure 首席技术官 Mark Russinovich 发文宣布将关键产品<a aria-label="抗量子混合加密迁移目标（微软安全博客）" href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">抗量子混合加密迁移目标</a>由 2029 年底提前两年至 <em>2027 年底</em>，核心诱因是前沿大模型已展现出加速挖掘传统加密漏洞的能力。同日美国支付巨头 Fiserv 宣布成立<a aria-label="抗量子安全专项服务团队（Fiserv 新闻稿）" href="https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice">抗量子安全专项服务团队</a>，路透亦披露摩根大通将节点锁定 2027 年 7 月 1 日，带动美股网安 ETF（BUG）本月涨 17%、LSCC 涨 62%、FFIV 涨 38%。</p>
+        <p>国内资金与标杆采购同步跟进。12 月 18 日盘后<strong>工商银行</strong>与<strong>农业银行</strong>公告由母行自有资金直接向中国互联网投资基金出资 100 亿元、50 亿元（含置换原资管/基金子公司已实缴的 29 亿与 14.5 亿元，尚待监管批复），该基金由中央网信办与财政部联合发起、聚焦网安与 AI 等领域。设备与终端端，四川天府银行启动兼具国密与抗量子能力的服务器密码机采购，对应<strong>三未信安</strong>与银行身份认证终端厂商<strong>飞天诚信</strong>；<strong>*ST禾信</strong>同日披露<a aria-label="配套定增募资 1.504 亿元（网易财经报道）" href="https://www.163.com/dy/article/LEF4G8IO0519QIKK.html">配套定增募资 1.504 亿元</a>（88.10 元/股），足额覆盖收购量子测控标的量羲技术 56% 股权的现金对价。</p>
       </div>
-      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html">ST-AWS 长协公告</a> ／ <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html">ST-Almae 公告</a> ／ <a href="https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaewtz3060821.shtml">光迅科技许可报道</a> ／ <a href="https://wap.eastmoney.com/a/202610123892875888.html">杰普特订单报道</a></div></details>
+      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">微软安全博客</a> ／ <a href="https://investors.fiserv.com/news-releases/news-release-details/fiserv-takes-quantum-cyber-threat-new-security-practice">Fiserv 新闻稿</a> ／ <a href="https://www.163.com/dy/article/LEF4G8IO0519QIKK.html">禾信仪器定增结果</a></div></details>
     </div>
-    <div class="sig-chips"><span class="chip">光迅科技</span><span class="chip">杰普特</span><span class="chip">源杰科技</span><span class="chip">太辰光</span></div>
+    <div class="sig-chips"><span class="chip">工商银行</span><span class="chip">农业银行</span><span class="chip">三未信安</span><span class="chip">飞天诚信</span><span class="chip">*ST禾信</span></div>
   </div>
 
-  <div class="sig-card" id="sig-gws">
+  <div class="sig-card" id="sig-ai">
     <div class="sig-inner">
-      <div class="hero-pill-row"><span class="pill pill-new">AI 生态 · 平台收费与安全</span></div>
-      <h3 class="sig-title">谷歌 Workspace 明年征“Agent 税”并 30 天清记忆，催化端侧与安全治理</h3>
+      <div class="hero-pill-row"><span class="pill pill-new">海外算力 · 融资与业绩分化</span></div>
+      <h3 class="sig-title">Anthropic 拟融 170 亿美元买芯片推升费半周涨 11.2%，存储现货四连跌破百万点</h3>
       <div class="sig-body">
-        <p>谷歌更新 Workspace AI 补充条款与<a aria-label="配额分层路线图（Google Workspace 开发者文档）" href="https://developers.google.com/workspace/guides/quota-usage-tiers">配额分层路线图</a>，自 <em>2027 年 2 月 1 日</em>起，ChatGPT、Claude 等外部 AI 须强制经官方 MCP 网关接入，且禁止保留 Gmail、Drive 衍生的向量嵌入与用户记忆超过 <em>30 天</em>；4 月 1 日起免费档设每日 5,000 次上限（单次 Gmail 线程搜索扣 10 次），超量须切入付费档从第 1 次起计费，而域内原生 Gemini 与获批的企业自建内部智能体均享豁免。</p>
-        <p class="sig-take"><strong>预期差：</strong>表面是云巨头收“过路费”压制第三方大模型，实则锁死云端上下文反而倒逼三路增量突围——云端能卡住 API 却锁不住本地终端，强化本地化记忆的端侧 SoC（<strong>瑞芯微</strong>）与 OpenAI 便携硬件组装电池链（<strong>立讯精密</strong>、珠海冠宇）；企业将长期记忆收归内网，叠加 AI 辅助漏洞攻击与后量子密码迁移加速（Palo Alto 单季营收增 39%），直接抬升 MCP 安全网关与抗量子密码刚需（<strong>深信服</strong>、<strong>三未信安</strong>）。</p>
+        <p>周内海外 AI 融资担忧明显缓解：Anthropic 洽谈约 170 亿美元债务融资专门采购英伟达芯片（高盛、阿波罗、黑石参与，英伟达或担约 25% 残值），并将在 12 月 21 日盘前纳入纳斯达克 100 指数（替换 CoreWeave，后者刚敲定 43 亿美元定期贷款）。五大云厂商 CDS 全线收窄 68.6bp。<a aria-label="甲骨文 FY27Q2 财报（Oracle 官网）" href="https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/">甲骨文 FY27Q2</a> 营收 221 亿美元（+38%）、IaaS 增 146%；<a aria-label="美光 FY27Q1 财报（Micron 官网）" href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/">美光 FY27Q1</a> 营收 636.1 亿美元（+366%）、非 GAAP 毛利率达 <em>87.0%</em> 且确认 2027 年 HBM 售罄，推动费城半导体指数周涨 <em>11.2%</em>。</p>
+        <p class="sig-take"><strong>预期差：</strong>指数反弹掩盖了产业链内部的冷热撕裂。存储现货 DXI 指数四连跌破百万点至 969,764 点（DDR5 现价 51.33 美元跌破 DDR4 的 53.34 美元），美光绩后次日反跌 6.2%；甲骨文 RPO 达 6,380 亿美元虽同比增 1,150 亿，但较前季 6,640 亿美元出现 8 季来首降，单季自由现金流为 -244 亿美元。A 股海外算力链由此转向订单能见度更高的光芯片、无源连接与高端基材（<strong>源杰科技</strong>、<strong>杰普特</strong>与 Q 布龙头<strong>菲利华</strong>）。</p>
       </div>
-      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://developers.google.com/workspace/guides/quota-usage-tiers">Google Workspace 配额文档</a> ／ <a href="https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/">Android Authority 条款解析</a></div></details>
+      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/">甲骨文 FY27Q2 财报</a> ／ <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/">美光 FY27Q1 财报</a></div></details>
     </div>
-    <div class="sig-chips"><span class="chip">瑞芯微</span><span class="chip">立讯精密</span><span class="chip">深信服</span><span class="chip">三未信安</span></div>
+    <div class="sig-chips"><span class="chip">源杰科技</span><span class="chip">杰普特</span><span class="chip">菲利华</span></div>
   </div>
 
-  <div class="sig-card green" id="sig-uas">
+  <div class="sig-card green" id="sig-oil">
     <div class="sig-inner">
-      <div class="hero-pill-row"><span class="pill pill-data">军工与低空 · 预算与政策</span></div>
-      <h3 class="sig-title">美防长公布 117 亿美元无人计划、反无占四成，与国内低空安全共振</h3>
+      <div class="hero-pill-row"><span class="pill pill-data">能源航运 · 贸易磋商与运价</span></div>
+      <h3 class="sig-title">中美初探原油赴华炼制但仍受制关税，SCFI 连涨 4 周至 3,812.91 点</h3>
       <div class="sig-body">
-        <p>12 月 15 日，美国防部长赫格塞斯在行业日公布 FY2027 预算项下的“Elite 8”八大无人产品线，拟投约 <em>117 亿美元</em>，其中<a aria-label="反无人机系统独占 49 亿美元（Gulf News 报道）" href="https://gulfnews.com/world/americas/hegseth-unveils-117-billion-plan-to-boost-us-drone-warfare-unmanned-military-systems-1.500787078">反无人机系统独占 49 亿美元</a>（占比 42%），超过四类空中打击与侦察无人机预算总和，核心意在扭转“用百万美元拦截弹打千元无人机”的效费比倒挂。</p>
-        <p>国内政策面同频提速：“十五五”109 项重大工程中的低空基础设施单列“重点区域部位低空安全防护能力建设”，国家发改委主任郑栅洁 12 月 16 日在《求是》发文强调适度超前建设低空安全基础设施。海内外反无投入从应急采购转向常态化基建，预算直接对应红外光电探测（<strong>睿创微纳</strong>）、高能激光反制光源（<strong>锐科激光</strong>）与低空监视雷达（<strong>国睿科技</strong>）三个硬件环节。</p>
+        <p>美国能源部长 Chris Wright 证实，<a aria-label="美方正与中国初步磋商原油赴华炼制（The National 报道）" href="https://www.thenationalnews.com/news/us/2026/12/17/us-considers-sending-oil-to-china-for-refining-energy-chief-says/">美方正与中国初步磋商原油赴华炼制</a>，强调若落地将由商业企业执行而非政府间协议，目前无明确时间表及量级；同时中东航运摩擦推升布油周涨 6.19% 至 90.02 美元/桶。集运端，12 月 18 日上海航运交易所<a aria-label="SCFI 综合指数（上海航运交易所）" href="https://en.sse.net.cn/indices/scfinew.jsp">SCFI 综合指数</a>涨 2.62% 至 <em>3,812.91 点</em>（连涨 4 周），欧线每 FEU 涨 3.23% 至 4,859 美元，美西、美东分别大涨 6.03%、5.93%，集运欧线期货 2701 合约自 11 月 10 日以来涨 53%。</p>
+        <p class="sig-take"><strong>预期差：</strong>“来料加工”消息易刺激炼化股短线情绪，但中国对美原油目前仍加征 20% 额外关税，且国内成品油需求达峰后须靠出口配额消化，WTI 与布油约 8 美元价差难以直接转为<strong>中国石化</strong>与<strong>荣盛石化</strong>的账面套利；相较之下，春节前集中出货叠加油轮地缘溢价，使<strong>中远海控</strong>与<strong>招商轮船</strong>已具备现期运价同升的硬支撑。</p>
       </div>
-      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://gulfnews.com/world/americas/hegseth-unveils-117-billion-plan-to-boost-us-drone-warfare-unmanned-military-systems-1.500787078">Gulf News 美防长计划报道</a></div></details>
+      <details class="references"><summary>查阅核心来源</summary><div class="sig-source"><a href="https://www.thenationalnews.com/news/us/2026/12/17/us-considers-sending-oil-to-china-for-refining-energy-chief-says/">The National 能源磋商报道</a> ／ <a href="https://en.sse.net.cn/indices/scfinew.jsp">上海航运交易所 SCFI</a></div></details>
     </div>
-    <div class="sig-chips"><span class="chip">睿创微纳</span><span class="chip">锐科激光</span><span class="chip">国睿科技</span></div>
+    <div class="sig-chips"><span class="chip">中国石化</span><span class="chip">荣盛石化</span><span class="chip">中远海控</span><span class="chip">招商轮船</span></div>
   </div>
 </div>
 
 <div class="section-hd"><span class="section-num">BRIEFING</span><h2 class="section-title" id="background" tabindex="-1">行业快讯</h2><div class="section-rule"></div></div>
 <div class="bg-grid">
   <div class="bg-card red-l">
-    <div class="bg-head"><span class="bg-tag">生物医药</span><h3 class="bg-title">Moderna 肿瘤疫苗膀胱癌 2 期过线带动 AI 制药反弹，恒瑞大跌现集采口径差</h3></div>
-    <div class="bg-body"><p>12 月 17 日默沙东与 Moderna 宣布个体化 mRNA 疫苗 intismeran 联用 K 药在<a aria-label="高危膀胱癌 2 期期中分析达扩展标准（默沙东公告）" href="https://www.merck.com/news/merck-and-moderna-announce-phase-2-interpath-005-trial-evaluating-intismeran-autogene-plus-keytruda-pembrolizumab-in-patients-with-radically-resected-high-risk-muscle-invasive-urothelial-cance/">高危膀胱癌 2 期期中分析达扩展标准</a>（黑色素瘤外首个阳性 2 期），美股 AI 生命科学股领涨带动 A/H 卖铲人反弹；同日<strong>恒瑞医药</strong>因碘佛醇入十三批集采及 GSK 并购竞品传闻大跌，但卖方测算该单品经多轮地方集采后年销已降至 <em>10 亿元出头</em>（占内生收入约 6%），与市场按旧口径“超 30 亿”恐慌杀跌存在温差。</p></div>
-    <div class="bg-chips"><span class="chip">恒瑞医药</span><span class="chip">华大智造</span></div>
+    <div class="bg-head"><span class="bg-tag">生物医药</span><h3 class="bg-title">全国单抗类联盟集采文件落地，12 月 29 日合肥开标</h3></div>
+    <div class="bg-body"><p>12 月 18 日晚全国单抗联盟采购办发布<a aria-label="2 号采购文件（澎湃新闻）" href="https://www.thepaper.cn/newsDetail_forward_34738123">2 号采购文件</a>，覆盖阿达木、贝伐珠、地舒、利妥昔、曲妥珠、托珠与英夫利西单抗 7 个通用名（15 个品规），采购期延至 2030 年 6 月 30 日；双锚点与梯度带量规则替代唯低价竞价，减轻了复宏汉霖、信达生物、迈威生物等存量龙头估值压制。</p></div>
   </div>
 
   <div class="bg-card blue-l">
-    <div class="bg-head"><span class="bg-tag">存储周期</span><h3 class="bg-title">德勤预计存储占资本支出比重冲向 65%，DRAM 短缺或延续至 2028 年下半年</h3></div>
-    <div class="bg-body"><p>德勤最新预测显示，存储器占半导体资本支出比重将由 2026 年的 40% 升至 2027 年的 55%、2028 年的 <em>65%</em>，AI 服务器 DRAM 合约价较 2025Q1 至 2026Q4 累计翻六倍；NAND 供给或在 2027 下半年随新产能缓解，但占存储收入七成的 DRAM 新增供应要到 2029–2030 年才释出，高景气周期显著拉长。</p></div>
+    <div class="bg-head"><span class="bg-tag">潮玩消费</span><h3 class="bg-title">泡泡玛特星星人入选羊年春晚吉祥物，纽约旗舰店开业</h3></div>
+    <div class="bg-body"><p>12 月 17 日总台发布 2027 羊年春晚吉祥物“善绵绵”，为春晚首次联动中国成熟商业潮玩 IP；18 日纽约第五大道约 7,000 平方英尺旗舰店开业、段永平现身剪彩。星星人 2026H1 收入 26.5 亿元（+581%）已成第二大 IP，联名款“温暖小羊”二手价两日跳涨至 247 元。</p></div>
   </div>
 
   <div class="bg-card accent-l">
-    <div class="bg-head"><span class="bg-tag">算力硬件</span><h3 class="bg-title">摩尔线程 Q3 单季扭亏并交付 2 万卡集群，方正科技 AI PCB 占比冲向 80%</h3></div>
-    <div class="bg-body"><p>国信证券跟踪显示，<strong>摩尔线程-U</strong>前三季度营收 32.89 亿元（+319%）、Q3 单季营收 15.52 亿元实现扭亏（归母净利 0.49 亿元），MTT S5000 12 月首次完成单体 <em>2 万卡</em>智算集群点亮；<strong>方正科技</strong> Q3 毛利率 <em>37.35%</em> 创历史新高（连升 7 季），随 1.6T 光模块与国产 AI 服务器放量，2027 年 AI PCB 占比有望升至 80%。</p></div>
-    <div class="bg-chips"><span class="chip">摩尔线程-U</span><span class="chip">方正科技</span></div>
-  </div>
-
-  <div class="bg-card green-l">
-    <div class="bg-head"><span class="bg-tag">航运物流</span><h3 class="bg-title">霍尔木兹海峡风险升温拉动油运反弹，欧线受拥堵月涨 30%、美线高位回落</h3></div>
-    <div class="bg-body"><p>伊朗扩大霍尔木兹海峡周边航运打击推升油价与油运股反弹，上周 VLCC 1 年期租维持 <em>22 万美元/天</em>高位（招商轮船、中远海能）；集运端分化明显，北欧运价受港口拥堵与减舱推动自 11 月中旬累计涨 <em>30%</em> 至 4,450 美元/FEU，美东、美西则分别自高点回落 15% 与超 20%。</p></div>
-    <div class="bg-chips"><span class="chip">招商轮船</span><span class="chip">中远海能</span></div>
-  </div>
-
-  <div class="bg-card purple-l">
-    <div class="bg-head"><span class="bg-tag">前沿制造</span><h3 class="bg-title">聚变锂-6 富集与涉钨部件受关注，金刚石散热切入算力与光模块验证</h3></div>
-    <div class="bg-body"><p>聚变工程化“氚自持”推高锂-6 同位素多级离心萃取机（<strong>国机通用</strong>）与托卡马克涉钨偏滤器（<strong>安泰科技</strong>，国内份额近半）景气；算力热管理端，<strong>沃尔德</strong> 12 英寸金刚石散热晶圆已中标曙光数创单晶方案并拟定增扩产，<strong>九州一轨</strong>参股公司通创九州一期金刚石基板项目已点火（达产规划年产 6,000 万颗）。</p></div>
-    <div class="bg-chips"><span class="chip">国机通用</span><span class="chip">安泰科技</span><span class="chip">沃尔德</span><span class="chip">九州一轨</span></div>
+    <div class="bg-head"><span class="bg-tag">整车出海</span><h3 class="bg-title">吉利联合收购沃尔沃根特工厂 75% 股权并接收成都工厂</h3></div>
+    <div class="bg-body"><p>12 月 18 日吉利控股与吉利汽车宣布以 3.43 亿欧元基础对价（约 24.84 亿元人民币，上限 4.5 亿欧元）收购比利时根特工厂 75% 股权（完成后分别持 40%、35%、25%），并斥资 14.28 亿元现金买下成都工厂资产，欧洲本地化多品牌产能落地加速。</p></div>
   </div>
 
   <div class="bg-card gray-l">
-    <div class="bg-head"><span class="bg-tag">出海制造</span><h3 class="bg-title">欧对华半钢胎反补贴终裁落地、胎企跨年提价，欧洲海风 AR8 明年初开标</h3></div>
-    <div class="bg-body"><p>12 月 5 日欧洲对华半钢胎反补贴终裁落地，12 月国内轮胎开工率降至约 60% 创近 4 年新低加速出清，头部胎企借跨年涨价与海外基地修复 2027H1 盈利（赛轮轮胎、森麒麟）；风电侧英国海风 AR8 将于明年 2 月公布结果，<strong>大金重工</strong>德国 Gennaker 过渡段订单预计明年交付。</p></div>
-    <div class="bg-chips"><span class="chip">赛轮轮胎</span><span class="chip">大金重工</span></div>
+    <div class="bg-head"><span class="bg-tag">智能汽车</span><h3 class="bg-title">三部门通报尊界 V800 支架断裂原因，江淮召回 25,321 辆</h3></div>
+    <div class="bg-body"><p>12 月 19 日联合调查组认定，江淮在基于同平台修改制动踏板总成支架设计时未充分评估承载强度导致过载断裂，排除材料与装配缺陷；江淮决定召回 S800、V800 与 V680 共 25,321 辆免费更换改进件，车企快迭代周期内的安全检测权重将抬升。</p></div>
+  </div>
+
+  <div class="bg-card green-l">
+    <div class="bg-head"><span class="bg-tag">化工材料</span><h3 class="bg-title">11 月制冷剂出口额增 20.7%，碳酸锂周涨 9.5%</h3></div>
+    <div class="bg-body"><p>11 月我国 HFCs 出口 5.2 万吨（同比 +15.5%、环比 +30.7%）、出口额 23.7 亿元，其中 R125/R143a 创单月历史新高、R32 同比年内首转正；同期电碳价格受津巴布韦出口预期与减产推动周涨 9.5% 至 9.2 万元/吨，锂云母周涨 16.8%，社会库存环减 980 吨。</p></div>
+  </div>
+
+  <div class="bg-card purple-l">
+    <div class="bg-head"><span class="bg-tag">晶圆与聚变</span><h3 class="bg-title">海外存储巨头加码美扩产，国内合肥聚变项目临近立项</h3></div>
+    <div class="bg-body"><p>台积电拟投 226 亿美元于德州建 2nm 厂，美光投 250 亿美元在纽约建 HBM 封装基地（预计 2031 年投产），亚翔集成中标新加坡联电 P4 一期 5.2 亿美元项目；国内合肥 CFEDR 项目总投资约 1,000 亿元、预计 2027 年初立项并启动土建与设备招标（关注合锻智能、安泰科技、景业智能）。</p></div>
   </div>
 </div>
 
@@ -412,36 +407,36 @@ a:focus-visible,summary:focus-visible,[id][tabindex]:focus-visible{
   <table aria-label="跟踪变量" class="watch-table" role="table">
     <thead role="rowgroup"><tr role="row"><th id="watch-col-0" role="columnheader" scope="col">跟踪对象</th><th id="watch-col-1" role="columnheader" scope="col">验证窗口</th><th id="watch-col-2" role="columnheader" scope="col">观察指标</th><th id="watch-col-3" role="columnheader" scope="col">何时需要调整判断</th></tr></thead>
     <tbody role="rowgroup">
-      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">具身模型商业化与 CES 2027</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年 1 月上旬</td><td data-label="观察指标" headers="watch-col-2" role="cell">Agility Digit 5 真机首秀表现、PI Pi-1 外部合作方落地案例及 T 链 V4 工艺定点</td><td data-label="改判条件" headers="watch-col-3" role="cell">若 Digit 5 订单转化延迟或 T 链灵巧手未如期切换 MIM/空心杯自制，硬件新工艺溢价将回吐</td></tr>
-      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">手术机器人省级配置与招采</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年上半年</td><td data-label="观察指标" headers="watch-col-2" role="cell">鲁苏京浙等额度大省审批节奏、医院中标单价及国产腔镜品牌中标份额</td><td data-label="改判条件" headers="watch-col-3" role="cell">若地方集采压价幅度超预期或省级批复进度慢于季度节奏，装机业绩兑现将延后</td></tr>
-      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">光芯片产能与 Shuffle 交付</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年 Q1–Q2</td><td data-label="观察指标" headers="watch-col-2" role="cell">光迅 Almae 交割里程碑确认、杰普特北美客户 2027 框架协议落地及 NPO 月产爬坡</td><td data-label="改判条件" headers="watch-col-3" role="cell">若海外云厂 CPO/NPO 交换机交付再度推迟超一个季度，无源器件起量节奏需下修</td></tr>
-      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">海外办公平台 Agent 收费跟进</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年 2 月与 4 月</td><td data-label="观察指标" headers="watch-col-2" role="cell">Workspace MCP 强制切换执行度，以及微软 M365、Slack 是否宣布跟进类似收费条款</td><td data-label="改判条件" headers="watch-col-3" role="cell">若谷歌放宽 30 天记忆限制或主流 SaaS 未跟进封锁，端侧与安全网关的替代催化将减弱</td></tr>
-      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">美反无预算落地与国内低空招采</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年 Q1–Q2</td><td data-label="观察指标" headers="watch-col-2" role="cell">美 FY2027 国防拨款最终批准金额，以及国内重点区域低空安防示范项目招标额</td><td data-label="改判条件" headers="watch-col-3" role="cell">若国内低空安全停留在规划文件而缺乏省级财政专项招采，军工板块易回归主题轮动</td></tr>
-      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">G7 央行紧缩与霍尔木兹运价</td><td data-label="验证窗口" headers="watch-col-1" role="cell">12 月下旬至 2027 年 Q1</td><td data-label="观察指标" headers="watch-col-2" role="cell">欧央行议息声明及英日央行利率决议，叠加波斯湾油轮保费与 VLCC 现货运价</td><td data-label="改判条件" headers="watch-col-3" role="cell">若中东航运摩擦迅速缓和且欧日央行转鸽，油运与通胀对冲交易将同步降温</td></tr>
+      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">MATCH 法案与 AI OVERWATCH 投票</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年 12 月 21 日当周</td><td data-label="观察指标" headers="watch-col-2" role="cell">美众院快速审议程序（2/3 多数）最终票型及民主党领导层态度</td><td data-label="改判条件" headers="watch-col-3" role="cell">若法案顺延至 2027 年新国会，国内晶圆厂设备采购缓冲期延长，国产替代情绪或先冲高回落</td></tr>
+      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">Anthropic 纳指纳入与 170 亿融资</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年 12 月下—2027 年 1 月</td><td data-label="观察指标" headers="watch-col-2" role="cell">12 月 21 日盘前指数被动买盘承接度及高盛/黑石债务方案落地条款</td><td data-label="改判条件" headers="watch-col-3" role="cell">若融资条件收紧或英伟达残值担保缩水，海外算力信用利差可能再次走阔</td></tr>
+      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">SuperSONIC 开源与 T 链新视频</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年底—2027 年 1 月</td><td data-label="观察指标" headers="watch-col-2" role="cell">英伟达开源代码权重上线节奏、特斯拉机器人演示及 1 月 CES 展实机表现</td><td data-label="改判条件" headers="watch-col-3" role="cell">若年底未见演示或机器人成交占比继续冲高突破 5%，短线拥挤回撤风险将抬升</td></tr>
+      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">DRAM 现货 DXI 与合约价</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年 Q1</td><td data-label="观察指标" headers="watch-col-2" role="cell">DDR5 现货能否止跌重回 DDR4 上方，以及云厂一季度合约价谈判结果</td><td data-label="改判条件" headers="watch-col-3" role="cell">若现货连跌蔓延至服务器合约价下修，存储板块需按周期筑顶而非 HBM 紧缺定价</td></tr>
+      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">全国单抗联盟集采现场开标</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2026 年 12 月 29 日</td><td data-label="观察指标" headers="watch-col-2" role="cell">7 个通用名中选率、平均降幅及原研不带量复活比例</td><td data-label="改判条件" headers="watch-col-3" role="cell">若热门品规击穿锚点触发超预期降价，存量品种估值修复逻辑需下修</td></tr>
+      <tr role="row"><td data-label="跟踪对象" headers="watch-col-0" role="cell">美油赴华关税与 SCFI 运价</td><td data-label="验证窗口" headers="watch-col-1" role="cell">2027 年 1 月</td><td data-label="观察指标" headers="watch-col-2" role="cell">20% 美油关税与成品油出口配额变动、春节前 FAK 涨价函实际兑现率</td><td data-label="改判条件" headers="watch-col-3" role="cell">若关税与出口配额双双松动，炼化价差弹性将从预期转为可量化盈利增量</td></tr>
     </tbody>
   </table>
 </div>
 
 <div class="section-hd"><span class="section-num">STOCK WATCH</span><h2 class="section-title" id="stocks" tabindex="-1">高频标的速览</h2><div class="section-rule"></div></div>
 <div class="ticker-grid">
-  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">光迅科技</h3></div><div class="ticker-right"><div class="ticker-logic">光模块与光芯片全产业链厂商。穿透持股约 48.53% 的法国子公司 Almae 获意法半导体技术许可与产能承接，对应 <em>2.5 亿美元</em>初始对价及最高 5,000 万美元里程碑，意法半导体同步宣布在法国图尔投超 2.5 亿美元扩产。</div><div class="ticker-source"><a href="https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkaewtz3060821.shtml">Almae 许可报道</a> ／ <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html">ST 官方公告</a></div></div></div>
-  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">杰普特</h3></div><div class="ticker-right"><div class="ticker-logic">激光器及光连接无源器件核心标的。2026 年累计获北美客户 V <em>1.63 亿美元</em>（约 11.1 亿元）光连接订单，覆盖 MPO、MMC 与 CPO/NPO 纯增量器件 Shuffle Box，单台交换机 Shuffle 价值量约 2,500 美元。</div><div class="ticker-source"><a href="https://wap.eastmoney.com/a/202610123892875888.html">北美客户订单报道</a></div></div></div>
-  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">广和通</h3></div><div class="ticker-right"><div class="ticker-logic">无线通信模组向端侧具身开发平台延伸。自研 Fibot 平台早在 2024 年底即用于 PI 数据采集并率先支持 Pi-0.6 端侧部署，前三季度汽车业务收入翻倍至 <em>16 亿元</em>以上，主业正消化存储涨价传导滞后影响。</div><div class="ticker-source"><a href="https://www.unite.ai/physical-intelligence-raises-more-than-1-5b-at-20-6b-valuation/">PI Pi-1 技术解析</a></div></div></div>
-  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">超研股份</h3></div><div class="ticker-right"><div class="ticker-logic">超声图像引导方案切入手术机器人产业链。产品绑定海外手术机器人并取得 FDA 注册，借卫健委“十五五”腔镜机器人配置大增 <em>143.6%</em> 催化首日 20cm 涨停；公司主供超声影像引导组件，与国内腔镜整机厂属不同利润池。</div><div class="ticker-source"><a href="https://www.nhc.gov.cn/caiwusi/c100043/202612/7f99edd9a4b64273999600a8fbd37033.shtml">国家卫健委配置规划通知</a></div></div></div>
+  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">联讯仪器</h3></div><div class="ticker-right"><div class="ticker-logic">高速存储测试设备厂商。全资子公司武汉联讯获长鑫芯越 <em>5,000 万元</em>增资（持股 16.67%），主攻 FT 测试与 HBM KGD 设备研发，自研 ASIC 与 PE 芯片已流片，下游龙头直投绑定国产化窗口。</div><div class="ticker-source"><a href="https://emwap.eastmoney.com/a/202612183959419558.html">长鑫芯越增资报道</a></div></div></div>
+  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">晶合集成</h3></div><div class="ticker-right"><div class="ticker-logic">本土晶圆代工厂向高端封装延伸。拟以自有资金 <em>1.5 亿元</em>参设景芯集成（持股 27.27%、不并表），围绕算力与光电互联布局 2.5D/3D 硅中介层、混合键合与硅电容工艺。</div><div class="ticker-source"><a href="https://wap.eastmoney.com/a/202612163957098667.html">景芯集成公告报道</a></div></div></div>
+  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">*ST禾信</h3></div><div class="ticker-right"><div class="ticker-logic">高端科学仪器叠加超导量子测控布局。12 月 18 日披露配套定增以 88.10 元/股募资 <em>1.504 亿元</em>（净额 1.46 亿元），覆盖收购量羲技术 56% 股权现金对价；量羲 2026 年公开中标已达 2.16 亿元。</div><div class="ticker-source"><a href="https://www.163.com/dy/article/LEF4G8IO0519QIKK.html">定增发行结果报道</a></div></div></div>
+  <div class="ticker-card"><div class="ticker-left"><h3 class="ticker-name">田中精机</h3></div><div class="ticker-right"><div class="ticker-logic">机器人绕线设备稀缺卡位。已拿到北美大客户 V3 试制产线订单并推进 V4 手部空心杯方案，同时引入日特电机专家优化张力器设计；受制设备交期约 3 至 4 个月，收入确认存在时滞。</div><div class="ticker-source"><a href="https://finance.biggo.com/news/9f0acd0c-26eb-42cf-87ad-99d4fa9f3c56">绕线机行业订单参考</a></div></div></div>
 </div>
 
 <div class="section-hd"><span class="section-num">GLOSSARY</span><h2 class="section-title" id="terms" tabindex="-1">新词速查</h2><div class="section-rule"></div></div>
 <div class="gloss-wrap">
   <details class="gloss-fold">
-    <summary>展开今日 3 个技术新词释义（动作原生预训练 ／ 光纤重排盒 ／ 模型上下文协议）</summary>
+    <summary>展开今日 3 个技术新词释义（MATCH 法案 ／ 后量子密码 ／ DXI 指数）</summary>
     <div class="gloss-grid">
-      <div class="gc"><h3 class="gc-term">动作原生预训练（Action-Native Pre-training）</h3><div class="gc-def">在基础模型预训练阶段即将机器人连续动作与图像、视频、文本联合建模，而非先训练视觉语言模型再后挂动作输出头。</div><div class="gc-why">PI 发布的 Pi-1 凭此路线将长程连续任务时长提升 10.5 倍至近 7 分钟，成为海内外头部具身模型趋同的新基座范式。</div></div>
-      <div class="gc"><h3 class="gc-term">光纤重排盒（Shuffle Box）</h3><div class="gc-def">在 CPO 与 NPO 光交换机狭小高密度空间内，用于对上千根数据光纤与保偏光纤进行交叉重排和多面板分配的无源光器件。</div><div class="gc-why">传统可插拔光模块无需该器件，属于 CPO/NPO 时代 0 到 1 的纯增量环节，单台交换机价值量约 2,500 美元。</div></div>
-      <div class="gc"><h3 class="gc-term">模型上下文协议（MCP）</h3><div class="gc-def">用于规范外部 AI 智能体如何安全调用企业应用、数据库与工具接口的标准化通信协议。</div><div class="gc-why">谷歌 Workspace 强制外部 AI 经官方 MCP 网关接入并按次计费，使 MCP 从开源连接规范升级为大厂定价上下文与安全治理的收费口。</div></div>
+      <div class="gc"><h3 class="gc-term">MATCH 法案（H.R.8170）</h3><div class="gc-def">美国众院跨党派推进的《硬件技术管制多边对齐法案》，要求荷日等盟友在 150 天内对齐半导体设备与维保出口限制，否则美方将单边动用长臂管辖。</div><div class="gc-why">法案脱离 NDAA 单独快审，直接影响 2027 年国内晶圆厂 DUV 光刻与刻蚀设备的采购窗口及维保替代节奏。</div></div>
+      <div class="gc"><h3 class="gc-term">后量子密码（PQC）</h3><div class="gc-def">基于数学难题设计、能够同时抵御量子计算与前沿 AI 密码分析攻击的新一代加密算法体系。</div><div class="gc-why">微软与摩根大通将迁移节点大幅提前至 2027 年，推动国内银行服务器密码机、安全网关与身份认证终端进入新一轮换代周期。</div></div>
+      <div class="gc"><h3 class="gc-term">DXI 指数</h3><div class="gc-def">集邦咨询编制的全球 DRAM 现货价格综合晴雨表，反映非合约渠道内存颗粒的边际供需变化。</div><div class="gc-why">该指数已连跌四周跌破百万点且 DDR5 倒挂于 DDR4，解释了美光绩后走弱及存储高景气内部显著分化的定价逻辑。</div></div>
     </div>
   </details>
 </div>
 
-<div class="footer"><span class="footer-ts">VOL.156 · 2026.12.17</span><span class="footer-brand">产业投研日报 · 怀新投研</span><a class="back" href="#contents">返回目录</a></div>
+<div class="footer"><span class="footer-ts">VOL.157 · 2026.12.20</span><span class="footer-brand">产业投研日报 · 怀新投研</span><a class="back" href="#contents">返回目录</a></div>
 </body>
 </html>
